@@ -1,0 +1,501 @@
+alert_id,customer_id,customer_name,account_number,transaction_date,transaction_amount,currency,counterparty,activity_type,channel,country,risk_country_flag,suspicion_reason
+1,bdd640fb-0667-4ad1-9c80-317fa3b1799d,Daniel Doyle,VXRC96001338908386,2021-11-15,32007.4,GBP,Lawrence-Pacheco,Crypto Purchase,Online Banking,US,1,transaction inconsistent with customer profile
+2,28df6ec4-ce4a-4bbd-8241-330b01a9e71f,Gina Moore,YKDC61559407816184,2025-05-07,33867.3,EUR,"Mcclure, Ward and Lee",Cash Deposit,Mobile App,UK,1,linked to high-risk jurisdiction
+3,3a578a8e-a948-4d99-8bbb-259911ce5dd2,Victoria Wyatt,DMIO52553419283276,2022-04-18,11709.78,EUR,"Watts, Robinson and Nguyen",Cash Deposit,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+4,3aa2e4f9-0e51-430d-86a7-ee39c4b032cc,Renee Morales,CGSW53767242388496,2024-12-17,21034.04,USD,Cox-Osborn,Cheque Deposit,ATM,UK,0,linked to high-risk jurisdiction
+5,1745d6d8-7e57-4ddf-8270-50a82369b584,Shannon Hernandez,FZVN91669784801845,2020-12-12,34937.16,USD,Graham-Chavez,Crypto Purchase,Online Banking,US,0,multiple small deposits suggesting structuring
+6,b83cfe0b-e037-45ed-b8db-0672f42d47cc,Jonathan White,DUJU89325288095701,2023-02-01,5200.29,USD,Allen-Allen,Cash Deposit,ATM,UAE,0,transaction inconsistent with customer profile
+7,15ed6269-1429-4c07-b26b-4776913e4de2,Rose Spence,RYEE78248963834657,2024-05-27,36513.62,EUR,Martinez-Walker,Cash Deposit,Mobile App,UK,0,counterparty flagged in adverse media
+8,8dcdcd03-969b-4662-8562-8059568cc69b,Daniel Jones,UBHC05183473829973,2024-01-09,44284.04,USD,Lee-Davis,Cheque Deposit,Online Banking,Hong Kong,1,linked to high-risk jurisdiction
+9,693dffbc-6c6f-4611-9ab3-3edf6e595ed3,Nicholas Nunez,UDBM51333872624731,2023-10-08,38676.11,GBP,"Garcia, Pearson and Fernandez",Wire Transfer,Branch,Nigeria,0,multiple small deposits suggesting structuring
+10,ed2662e9-17e0-41b7-b810-238303c72ba8,Cynthia Russell,PGMB26064746872343,2020-06-30,8216.44,USD,"Fitzgerald, Brown and Edwards",Wire Transfer,ATM,Hong Kong,0,transaction inconsistent with customer profile
+11,80bacd64-7a0e-4fea-958c-a9ba0cd620c2,Kim Brown,QCFC91361939909169,2024-10-22,30495.64,GBP,"Stewart, Green and Santiago",Cheque Deposit,Online Banking,US,0,multiple small deposits suggesting structuring
+12,655238a6-43ff-4011-bd1a-85dd506e5a9a,Matthew Bryant,YCAO99118384251354,2021-05-05,49477.22,EUR,Bass-Warner,Cheque Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+13,ce9e1a11-fcbb-4e59-bbdd-cf7c9c96e9ec,Aimee Montoya,JVDE41182449353487,2022-02-19,11529.5,GBP,Davis Group,Crypto Purchase,Mobile App,UAE,1,counterparty flagged in adverse media
+14,00e85ece-0b49-452d-86d4-83f3d450281c,Carlos Whitney,FXOR68011280598262,2020-05-09,43830.74,USD,Diaz-Fitzpatrick,Wire Transfer,Mobile App,Nigeria,0,rapid movement of funds without clear purpose
+15,e61fecc0-0a36-4ce7-9c57-0131f8e1daa7,Michael Estrada,LYRN92322602563421,2023-04-03,7229.29,GBP,Garrison and Sons,Wire Transfer,ATM,Hong Kong,0,counterparty flagged in adverse media
+16,75d66ed4-eb1f-49f2-910b-d1d033173470,Robert Savage,HAVG65414586850142,2024-12-08,20030.09,GBP,Johnson-Carlson,Wire Transfer,Mobile App,UK,0,transaction inconsistent with customer profile
+17,504d281f-c953-4b63-ba81-edd9587ef344,William Wilson,SGIB60883561595148,2022-08-18,7726.78,GBP,"Ortiz, Powell and Phillips",Cash Withdrawal,Branch,Nigeria,0,rapid movement of funds without clear purpose
+18,aa38d0a1-6ba2-4efe-b11c-6eb62095eef6,Megan Orr,TSJM80443699577738,2024-01-10,26502.81,EUR,"Jackson, Miller and Robertson",Cash Deposit,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+19,17e8392a-55ce-45db-9e87-e04ca2086977,Nicole Chambers,HZGE00379176936763,2021-04-03,38453.08,USD,"Watts, Stafford and Dalton",Cash Deposit,ATM,Nigeria,1,transaction inconsistent with customer profile
+20,6cd66193-c746-4f59-9b49-4e15e2add909,Robert Dominguez,OBRH17278895798687,2021-05-09,47695.41,EUR,"Hensley, Cole and Walton",Crypto Purchase,Online Banking,Germany,0,multiple small deposits suggesting structuring
+21,c40c5d91-46fd-4062-a33d-c7afd701410d,Kari Allen,OCWJ34558122362316,2023-06-20,42099.3,EUR,Daniels-Perry,Cheque Deposit,Online Banking,US,0,linked to high-risk jurisdiction
+22,63b4c08b-6b8e-469f-9538-5b0e34f3193c,Lauren Dominguez,YSMP05466889373467,2020-03-31,27015.01,EUR,Rogers-Shelton,Cash Deposit,ATM,Nigeria,1,multiple small deposits suggesting structuring
+23,d72b6108-2a40-4f12-b963-f37f67814c1f,Cameron Dean,AMSS01627204653755,2023-03-23,43948.22,USD,Walton-Decker,Wire Transfer,Branch,US,0,transaction inconsistent with customer profile
+24,78660765-14f7-4e8d-95bc-b8d04094dded,Joshua Cooke,LHUC00330923271937,2022-03-07,4374.11,USD,Jackson-Lawson,Cash Deposit,Online Banking,US,0,counterparty flagged in adverse media
+25,c71d5e60-1d52-46ab-b7e6-427cbf780e3f,Traci Rodriguez,AJSV66319314919058,2023-08-23,8339.84,EUR,"Wood, Hunter and Peterson",Cheque Deposit,Mobile App,US,0,linked to high-risk jurisdiction
+26,7d7ddbed-d284-476c-ab88-f83dd97dc9cd,Tyler Reid,OWEN28498776945314,2023-11-01,35676.15,USD,Christensen PLC,Crypto Purchase,Mobile App,Germany,0,linked to high-risk jurisdiction
+27,561e16d1-6105-416b-ab0e-664e9c3eb2d5,Samuel White,GLZI54948083136783,2024-01-19,11312.4,USD,"Joseph, West and Smith",Cash Deposit,Online Banking,Germany,0,transaction inconsistent with customer profile
+28,b118f68d-6786-4506-b8ba-8abc4b5305e5,Matthew Wood,RQLN85574443135182,2021-08-18,35421.26,GBP,Rodgers LLC,Wire Transfer,Branch,UK,0,transaction inconsistent with customer profile
+29,c29cfc0c-fa02-4aec-96ef-2ad6b97e6703,Diane Garcia,GJHL24082400842710,2024-11-18,25756.39,USD,Harrison-Alexander,Cash Withdrawal,Online Banking,Germany,1,counterparty flagged in adverse media
+30,40a26c60-0d27-4659-b72a-da9b2f32751e,Karen Short,MPCS02294131869993,2024-06-11,28852.96,GBP,Hayes-Ramos,Cash Withdrawal,Mobile App,US,1,rapid movement of funds without clear purpose
+31,6dc7cac7-fd72-4050-96a9-954fdc33e1f9,Marc Lynch,XDYG34123281206797,2022-06-23,17779.45,USD,Hall Ltd,Cash Withdrawal,Branch,Hong Kong,0,transaction inconsistent with customer profile
+32,743b65a2-dc0f-4fcf-b3f6-fe0d48603b32,David Baker,ZUSV36183242102499,2022-06-15,3124.57,EUR,Martinez-Barker,Crypto Purchase,Branch,US,1,counterparty flagged in adverse media
+33,45b1ed25-f153-4ae8-a70a-cc5cb321bf21,Katherine Miller,BNXK94013990490278,2025-07-17,22485.82,USD,Moon-White,Wire Transfer,ATM,Nigeria,0,transaction inconsistent with customer profile
+34,d0725b5c-a281-4044-af96-288295d82980,Brandon Bailey MD,VDFK67468071545168,2020-01-04,22212.22,EUR,"Booth, Murray and Brown",Cash Deposit,Branch,Hong Kong,0,transaction inconsistent with customer profile
+35,c1a6423b-9f64-4eed-9c9d-927d84b871bb,Mr. Anthony Adams Jr.,JOWP10932480861317,2020-12-30,48452.91,GBP,"Collier, Jimenez and Moran",Wire Transfer,Mobile App,Nigeria,0,rapid movement of funds without clear purpose
+36,6a5d932b-45ff-4c83-b495-db4e82456fb4,Veronica Sanchez,REMG98214658404499,2025-08-12,45131.9,GBP,Grimes-Griffin,Cash Withdrawal,Branch,Nigeria,0,rapid movement of funds without clear purpose
+37,8d4a75b8-551a-48ea-985a-0afa7bfdcc12,Jamie Cantu,GWHS63605766270289,2022-10-28,14333.94,EUR,Sawyer Group,Cheque Deposit,Mobile App,US,1,linked to high-risk jurisdiction
+38,74f93d17-e912-44bf-86a4-bae41986b4b2,Charles Pitts,ECPZ45961586578091,2021-12-30,48438.6,EUR,"Cohen, Mitchell and Perez",Cheque Deposit,Branch,Hong Kong,0,transaction inconsistent with customer profile
+39,1933918c-fa74-4761-af18-c1081723199d,Michele Garcia,FWJA05045562386922,2021-06-27,29250.46,EUR,Lynch Group,Cheque Deposit,Online Banking,UK,0,transaction inconsistent with customer profile
+40,7f671eec-3da7-4577-aee1-e86b9ea556aa,Briana Murray,IOIV07482175946474,2021-09-10,42581.99,GBP,Castaneda-Rodriguez,Cheque Deposit,Branch,Hong Kong,0,rapid movement of funds without clear purpose
+41,9326dffd-5be4-4f51-9269-869861a11729,Michael Johnson,VMIA90974395339421,2025-05-03,6082.34,EUR,"Williams, Kramer and Johnson",Wire Transfer,Branch,Germany,1,counterparty flagged in adverse media
+42,1712fb16-21a4-444f-bb7b-ee035d678bb1,Erin Perry,GEZR58842474517123,2023-05-19,28304.82,USD,"Diaz, Gibbs and Smith",Crypto Purchase,Online Banking,Hong Kong,0,linked to high-risk jurisdiction
+43,5e5ba13d-746c-4b77-9fa3-82e8895ccd99,Megan Richards,ULDV37098593174612,2020-05-20,13354.16,GBP,Torres Group,Crypto Purchase,Mobile App,UAE,0,transaction inconsistent with customer profile
+44,e3236d1a-3c1b-4acc-98e1-93311dba1267,Jasmine Watson,XWRN92617964053773,2023-01-31,564.84,EUR,Pollard LLC,Cheque Deposit,Branch,UK,0,counterparty flagged in adverse media
+45,a5135ea0-fa53-434d-a6d5-901d8b621d41,James Lopez,DOCV39005329318393,2021-12-24,13333.5,USD,Schroeder-Kramer,Cash Deposit,Online Banking,UAE,0,rapid movement of funds without clear purpose
+46,dbc080fd-46fb-4bf3-80b9-d4a3989240ac,Dr. Kimberly Lindsey,DVAE05395024026811,2024-01-19,41703.87,EUR,Strickland-Palmer,Crypto Purchase,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+47,38b77c07-80fb-4296-b3b6-a09b1beaf6ac,Amanda Logan,VQJO00766177115921,2021-01-27,46594.63,GBP,Weber-Richards,Wire Transfer,ATM,UK,0,counterparty flagged in adverse media
+48,fe9fecaa-6182-4347-933f-5a72b64fa54a,Elizabeth Wagner,NDZW18367365766156,2022-08-28,7856.85,USD,"Scott, Mckay and Mcdaniel",Cheque Deposit,Online Banking,Hong Kong,0,multiple small deposits suggesting structuring
+49,d4ef00aa-175a-41ec-912f-a61279699ed2,Jeffrey Garner,LZER09885165604945,2020-11-17,25319.91,USD,"Romero, Moore and Olson",Cash Deposit,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+50,d86a6460-59a1-420e-9bb4-3332d8e7012f,Ashley Ramirez,HZNR99809402445502,2021-03-21,2299.93,USD,"Sandoval, Jones and Figueroa",Wire Transfer,ATM,US,0,counterparty flagged in adverse media
+51,bf012e32-177d-4e7e-87d9-24cef8c88fae,Jamie Chavez,FLJX59910229014767,2025-03-01,35312.81,EUR,Perry-Lewis,Cash Deposit,Branch,UK,0,linked to high-risk jurisdiction
+52,6e0ed1e8-585d-4f86-9d23-24e6832920b7,Michael Watkins,QVJB36900343244510,2024-03-25,27324.96,USD,"Jordan, Anderson and Patel",Cheque Deposit,Online Banking,Nigeria,1,multiple small deposits suggesting structuring
+53,d556b37d-8f08-41ee-8011-316b3ae88926,Heather Sanders,XBNA71596966416052,2025-04-04,18296.11,GBP,Collier-Gillespie,Crypto Purchase,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+54,1b19d8b8-d830-4081-afcc-57dd168fae12,Kevin Warren,MJXK35218188355231,2021-03-30,17748.56,EUR,Gonzalez-Morrison,Cash Withdrawal,Online Banking,US,0,linked to high-risk jurisdiction
+55,134a5a2f-a7cf-405c-8257-cf73c29d782b,Raymond Snyder,YSYS79955271774490,2022-12-29,44082.67,GBP,"Jones, Murray and Johnson",Wire Transfer,ATM,Nigeria,0,linked to high-risk jurisdiction
+56,13a4a492-497d-416d-94ea-120a5e659654,Vanessa Davis,TQMO98079359782071,2022-12-03,13413.6,EUR,"Miller, Lucas and Williams",Cash Deposit,Mobile App,UK,0,linked to high-risk jurisdiction
+57,707df251-fdb1-429e-b010-ed13b526b22d,Lisa Cox,JMNY59051518644925,2020-09-10,10058.68,USD,"Alvarado, Rangel and Collins",Crypto Purchase,ATM,US,0,linked to high-risk jurisdiction
+58,64575bc4-a981-4098-b2cf-952da7f333b3,Michael Miller,RMUZ52816850542357,2021-08-19,19983.45,USD,Cooke and Sons,Cash Deposit,ATM,UAE,0,rapid movement of funds without clear purpose
+59,c9c23e69-d82c-4565-8bb9-07ec13c11754,Randy Conley,QBVK92962229270653,2023-10-12,34007.95,EUR,"Mitchell, Goodman and Cole",Crypto Purchase,Branch,UK,0,multiple small deposits suggesting structuring
+60,f7315749-4f39-49a8-bd3a-258288b4f474,Julie Conley,LVSO74688623924075,2024-09-18,9010.53,USD,Dawson PLC,Cash Deposit,Branch,Germany,0,multiple small deposits suggesting structuring
+61,1578d709-48f9-43d0-9fea-e1e0d9e604b3,Denise Whitehead,ENCH75060685361530,2022-09-17,21876.05,EUR,Combs Ltd,Cash Deposit,Mobile App,Germany,1,transaction inconsistent with customer profile
+62,2339ba19-2563-4cc3-8a97-ebf555d596af,Thomas Kennedy,EYWP79010432898614,2022-01-08,35468.39,GBP,Martinez-Allen,Cheque Deposit,Online Banking,UAE,0,multiple small deposits suggesting structuring
+63,750565f5-9f70-4368-8b3c-f8caa3925731,Russell Porter,RAUQ93246095396218,2023-01-25,31195.45,EUR,Ashley PLC,Cash Deposit,ATM,Germany,0,rapid movement of funds without clear purpose
+64,81f38dd4-fd03-4ada-8952-518581e03a5e,Jeanette Harrison,UMLI05153195205852,2023-12-14,16376.53,EUR,"Mendoza, White and Taylor",Crypto Purchase,Online Banking,US,0,rapid movement of funds without clear purpose
+65,752a7d25-f190-4b7e-86b4-69efb74eba93,Dakota Moody,BKJQ68740345054156,2023-05-27,33898.17,GBP,"Gonzales, Huber and Morgan",Cheque Deposit,ATM,Nigeria,0,transaction inconsistent with customer profile
+66,7f5db163-b12b-4680-bf07-2cb92fd340c0,Robert Adams,CXNC69284511544796,2021-06-01,15263.36,GBP,"Wallace, West and Acosta",Cash Withdrawal,ATM,Nigeria,0,linked to high-risk jurisdiction
+67,ff86cc31-9d66-4815-9a41-53b3e95f176c,Mark Moody,BCVU65820297021355,2023-04-04,25607.58,EUR,"Johnson, Hernandez and Cole",Wire Transfer,Branch,UAE,0,counterparty flagged in adverse media
+68,c359810a-71a6-414c-9f3c-44dc5ef787b8,Chad Richardson,KUIH10278681447394,2024-03-06,16825.89,GBP,Martinez Inc,Crypto Purchase,Online Banking,US,1,transaction inconsistent with customer profile
+69,b69f68c3-e60f-4420-ac33-350c73b911d8,Brandon Fleming,KVLW18844225831323,2024-03-14,12317.64,USD,Ward PLC,Cheque Deposit,Branch,Nigeria,0,counterparty flagged in adverse media
+70,fba6abf7-cdbc-4653-b7a7-e8b75e70f65f,Lisa Miller,JMWX78669125177852,2024-09-08,9802.32,EUR,"Matthews, Saunders and Anderson",Cash Withdrawal,Mobile App,Nigeria,0,transaction inconsistent with customer profile
+71,0e2f8958-de43-4e06-a924-706980bbae52,Kelly Torres,FKWH58414384249818,2025-06-14,44643.73,GBP,Vargas PLC,Cash Withdrawal,Online Banking,US,0,counterparty flagged in adverse media
+72,9fddde2e-a8a2-47ad-abd3-cdcd27794685,Lisa Kirby,SBAC09439690784473,2023-06-15,23281.04,EUR,Chavez-Barker,Wire Transfer,Branch,Nigeria,1,rapid movement of funds without clear purpose
+73,7bf7e1d3-6a66-4fce-b089-fc6d2877f5d9,Gerald Thomas,WKXL62588153714732,2020-10-27,33412.13,EUR,Roberts Group,Cheque Deposit,ATM,Nigeria,0,counterparty flagged in adverse media
+74,3f8ea40a-6b0a-40e3-9d89-6047dd39d793,Stephanie Li,SXKG27877470168733,2024-12-17,21394.36,EUR,Williams-Campbell,Cash Withdrawal,Online Banking,Hong Kong,0,rapid movement of funds without clear purpose
+75,a77d95f1-d7c4-4e9c-a1e0-fffc98f6fd7f,Donna Smith,DNEI56506098358416,2024-04-15,13033.66,GBP,Duran-Ramirez,Crypto Purchase,Mobile App,Hong Kong,0,rapid movement of funds without clear purpose
+76,9c6d52d5-ae2e-4af9-9f8c-c29ffd350c5f,William Long,ZKRL23986800025787,2021-04-07,3966.42,USD,"Barry, Taylor and Velazquez",Wire Transfer,ATM,UAE,0,counterparty flagged in adverse media
+77,fd98fe33-6498-4be9-a999-bbef518b2f21,Sarah Wheeler,QQRP94705516940974,2025-07-29,4120.83,GBP,"Lane, Griffith and Silva",Wire Transfer,Mobile App,Hong Kong,1,linked to high-risk jurisdiction
+78,b89f7039-a107-4c46-8634-17182ba6adb3,Sarah Hernandez,VHBS13075626368970,2021-03-05,3305.02,USD,"Clark, Nguyen and Bates",Crypto Purchase,Mobile App,Nigeria,1,rapid movement of funds without clear purpose
+79,f4e95734-5052-4700-a077-96a38685abaa,Thomas Peterson,LVYX49733484344375,2024-01-30,19534.89,EUR,Castro-Michael,Cash Deposit,Mobile App,Nigeria,1,multiple small deposits suggesting structuring
+80,1f33242d-49ac-4087-8601-5028b8beff3d,Kimberly Huang,MLYZ24041574733848,2022-04-23,15000.77,USD,Rodriguez Ltd,Cash Withdrawal,Online Banking,Nigeria,0,rapid movement of funds without clear purpose
+81,0cfef683-3e11-4afe-bd41-96fe963a8617,Kiara Little,BDNK71208267734540,2020-10-04,24333.54,USD,"Andrews, Nichols and Sharp",Crypto Purchase,Mobile App,Hong Kong,1,rapid movement of funds without clear purpose
+82,ebe5841f-e9c9-4c52-898c-60b3efc9909e,Stephen Thompson,BMZP24004991547887,2021-02-20,45985.13,EUR,"Mcdonald, Lee and Rodriguez",Cheque Deposit,Branch,Nigeria,0,transaction inconsistent with customer profile
+83,a5f60735-757b-4b29-bb2a-a1462999394c,Cody Doyle,ZJSV32966851612275,2022-02-09,4288.98,USD,Green and Sons,Wire Transfer,Mobile App,US,1,rapid movement of funds without clear purpose
+84,f43ba052-4459-4d6e-80f6-3229725d4259,Kevin Berry,IULW30174268414593,2021-11-11,16434.9,USD,Mendoza Group,Crypto Purchase,ATM,Nigeria,0,rapid movement of funds without clear purpose
+85,5fa5e0aa-9b11-4530-bd24-7c11bf6b8cdf,Joshua Ruiz,RZVG39187851910883,2024-11-14,12688.35,GBP,"Hernandez, Murphy and Meyer",Cash Withdrawal,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+86,b787ef8d-3495-411e-ae27-d4321dc1e7eb,Ann Dixon,ZBOE86790874064039,2020-08-14,11288.69,GBP,Henderson Ltd,Cash Deposit,Branch,US,1,transaction inconsistent with customer profile
+87,0f6ce9bf-fe7e-4362-8a89-b0f0105291d3,Andrea Peck,BJNF26567661825128,2023-05-06,31104.65,GBP,"Anderson, Irwin and Davenport",Wire Transfer,Mobile App,Hong Kong,1,linked to high-risk jurisdiction
+88,4c61845e-fa7e-4d94-85d1-fb63c194f97f,Nathan Coleman,MHHO52431069033119,2020-04-14,23305.2,USD,Harper-Warner,Crypto Purchase,Online Banking,Germany,0,transaction inconsistent with customer profile
+89,0b531932-bd94-49aa-bea6-e5b20c760d28,David Robinson,YBEQ43959953428364,2022-05-04,38911.82,GBP,Hawkins PLC,Crypto Purchase,Branch,Germany,1,multiple small deposits suggesting structuring
+90,2cd58759-e95d-4761-bc36-dc59e134edfc,Jessica Simpson,LUVM85662462873342,2023-12-09,28832.26,USD,Hart Group,Cash Withdrawal,Online Banking,UK,0,linked to high-risk jurisdiction
+91,636f6e5c-2253-4706-87ad-8b268eaa5841,Dalton Lucas,OLCR30469901398373,2022-10-31,5184.88,USD,Krueger-Smith,Cheque Deposit,Branch,Germany,0,multiple small deposits suggesting structuring
+92,bdd151b0-f64a-46ec-b0a5-648eefe9b3d0,Zachary Mendoza,HWTW36385467854458,2024-03-24,26683.99,EUR,Garcia-Zavala,Crypto Purchase,Branch,Germany,0,transaction inconsistent with customer profile
+93,51facefa-d6f8-4f7a-82fa-1da878308631,Jacqueline Gutierrez,SHXE04899642353693,2024-03-31,42493.82,USD,"Pena, Cohen and Scott",Cash Deposit,Mobile App,UAE,0,rapid movement of funds without clear purpose
+94,b93b17fb-f76d-45fd-bd16-45a0d253d966,Katherine Jackson,ZLFE87280801006231,2021-04-14,35394.7,USD,Robinson Group,Wire Transfer,ATM,Germany,0,counterparty flagged in adverse media
+95,a3422e50-9e2a-4324-8f79-a8a75f8a14bd,Lisa Webb,PAAR86008484086211,2024-06-17,38754.61,USD,Allen PLC,Cash Withdrawal,ATM,UAE,0,transaction inconsistent with customer profile
+96,5abca6e5-d0b1-43eb-809e-7a8086c5d1d6,James Watson,MOSH34101666870021,2024-04-02,14018.52,USD,Newman-Rivera,Wire Transfer,Mobile App,Germany,0,rapid movement of funds without clear purpose
+97,1869a217-f94d-4fcb-9ba3-496ffa323f69,Tamara Hall,WSPI01489025039261,2022-07-18,16886.19,USD,Elliott PLC,Crypto Purchase,Online Banking,Nigeria,0,multiple small deposits suggesting structuring
+98,ad5229dd-639f-4471-9975-0f00d5aba8ae,Evelyn Campos,EZWX18501631599965,2020-04-02,17082.91,EUR,"Nelson, Riddle and Henry",Crypto Purchase,Branch,Germany,0,transaction inconsistent with customer profile
+99,601bfbcb-f0ee-4cce-8d93-e14a5b167158,Michael Guerrero,CYTJ31142626551104,2023-10-13,12143.67,USD,Juarez-Garcia,Cash Withdrawal,Online Banking,Hong Kong,0,rapid movement of funds without clear purpose
+100,72e76b51-6e54-4c6d-aff8-e87e16591c89,Kayla Garcia,CLRC99560466183982,2023-03-28,22463.91,GBP,Taylor LLC,Cash Deposit,ATM,US,0,linked to high-risk jurisdiction
+101,103246b3-255b-4c1c-be3d-5ee444b64ec1,Donald Evans,ZCLI37993712406596,2022-10-20,15379.68,EUR,Cook-Ochoa,Crypto Purchase,Mobile App,Germany,0,rapid movement of funds without clear purpose
+102,982a2277-f966-459f-a6aa-59e5dc08bf29,Frank Valentine,GPKF65479356465193,2025-01-13,49831.91,EUR,"White, Saunders and Johnson",Crypto Purchase,ATM,Hong Kong,0,multiple small deposits suggesting structuring
+103,b5578b00-f166-4dcf-b62c-dfbcba2aa7ba,Robert Guerra,CZZN72434266179796,2024-07-18,12645.04,GBP,"Mclean, Kane and Barnes",Wire Transfer,ATM,UK,0,linked to high-risk jurisdiction
+104,5c0a1feb-f7ea-466e-8a6c-af9b09697101,Robin Wheeler,CDYH52909656101438,2024-05-30,9657.89,EUR,"Carpenter, Johnston and Griffin",Cash Withdrawal,ATM,Hong Kong,0,counterparty flagged in adverse media
+105,adf75924-c5b8-486b-b68b-4f7e64215e66,Kathryn Cooper,APDJ61125457387571,2023-09-23,29879.86,GBP,"Horton, Flores and Evans",Wire Transfer,ATM,US,0,multiple small deposits suggesting structuring
+106,05c8234b-1d76-4a66-b5f5-9cb0cf685878,Maria Byrd,FXHQ28258673622660,2025-03-22,806.0,EUR,Cole Group,Wire Transfer,ATM,UK,0,counterparty flagged in adverse media
+107,36fce0ac-b469-4db3-8123-a348638abdf6,Paul Stokes,CSDZ82553714785969,2023-05-04,14677.62,GBP,"Wilson, Bell and Ellis",Cash Withdrawal,Branch,UK,0,rapid movement of funds without clear purpose
+108,b4bba73f-ac70-41d1-9051-267f2c2ac34b,Tamara Lawrence,VEKD34125286692966,2021-07-31,23987.84,USD,Reid-Steele,Wire Transfer,Branch,UAE,0,rapid movement of funds without clear purpose
+109,2c591da8-fff9-4acf-ae42-05eea52fc3ec,Katherine Taylor,KOTB50723688767677,2021-06-03,5792.95,GBP,Cunningham and Sons,Cash Withdrawal,Mobile App,UK,0,transaction inconsistent with customer profile
+110,398f569b-465c-42cb-885e-b4894ac66780,Carol Ellis,XYYP88191485807836,2020-11-14,7671.18,EUR,"Greer, Potter and Evans",Crypto Purchase,Branch,US,1,rapid movement of funds without clear purpose
+111,4347dbca-7321-48b2-8840-405affd2f491,Robert Gonzales,DYZH39596292330958,2022-05-23,30355.25,EUR,"Ryan, Morris and Padilla",Wire Transfer,Mobile App,Nigeria,0,multiple small deposits suggesting structuring
+112,f3d04ffb-4470-4848-929e-cc924a11be44,Victoria Shelton,DEYZ60422325367294,2025-05-04,43022.32,USD,Brooks-Jones,Crypto Purchase,Branch,Germany,0,transaction inconsistent with customer profile
+113,17d50f59-c4d5-48f7-a14f-e093cb6ad0c7,Paul Neal,LOPK90175186363745,2022-05-31,47384.75,GBP,Kelley-Anderson,Wire Transfer,ATM,Hong Kong,1,linked to high-risk jurisdiction
+114,57ff51d9-c9ce-44bd-bc3f-1addda385db5,Pamela Williams,UZOA12770632424154,2020-09-13,8773.3,GBP,Beck-Banks,Wire Transfer,Branch,Nigeria,0,counterparty flagged in adverse media
+115,4e35da80-a027-4a18-a576-a4100d41ee47,Nicole Patterson,CWDA37129387005162,2024-01-24,23548.63,GBP,Perez Inc,Wire Transfer,ATM,Hong Kong,0,rapid movement of funds without clear purpose
+116,1a6b6a7d-1a38-4ad6-8e53-2ffdbb134f02,Stanley Taylor,YYEU21890927532697,2021-11-05,3651.87,GBP,Mosley and Sons,Crypto Purchase,Online Banking,Nigeria,1,linked to high-risk jurisdiction
+117,bae1e137-96ee-40e5-9f87-3b46c0a0473a,Victor Edwards,EHIU13899940438983,2023-05-02,32416.97,USD,Lucas-Bowers,Wire Transfer,Branch,UK,1,multiple small deposits suggesting structuring
+118,7eb0f62a-3d45-44eb-b465-5a21cb35097a,David Little,CQAL52696582710910,2022-03-25,29792.7,EUR,Williams Inc,Crypto Purchase,Mobile App,UK,0,multiple small deposits suggesting structuring
+119,81b13b80-65e1-40f5-8a0e-e8c4f2dcb12b,Micheal Wang,NWMC88924141832856,2024-12-26,35016.71,USD,"Hines, Santos and Day",Cheque Deposit,Mobile App,Nigeria,1,transaction inconsistent with customer profile
+120,bade8d5d-6fff-45cc-b2dc-6c344f67448e,Cynthia Sanchez,NDOT90421020275884,2021-06-02,44482.2,EUR,Martinez-Norman,Crypto Purchase,ATM,UK,1,counterparty flagged in adverse media
+121,1e38f711-e2ec-43f4-bba1-aed944cdbfdd,Alyssa Roman,IQCI91778507925241,2024-11-18,29397.43,GBP,"Sharp, Perez and Hicks",Crypto Purchase,Branch,US,0,rapid movement of funds without clear purpose
+122,03254fbd-dce8-41c5-9bd3-0aec0b461173,John Reyes,EFBR63536541951802,2021-11-24,45812.03,GBP,"Jarvis, Finley and Jones",Cheque Deposit,Mobile App,Hong Kong,0,transaction inconsistent with customer profile
+123,c605e58a-4845-4343-9db4-49dc77106966,Erin Tran,ALGJ94937597383206,2020-03-15,23553.52,USD,Weaver Ltd,Crypto Purchase,ATM,Hong Kong,1,linked to high-risk jurisdiction
+124,0274ce40-e090-46b6-b186-a5a8d6ee526b,April Sandoval,XXJD38367024103865,2023-11-25,16557.2,EUR,"Miller, Davis and Anderson",Cash Withdrawal,ATM,Hong Kong,0,counterparty flagged in adverse media
+125,97867b12-1328-4726-a4f4-34d6d1e91691,Jessica Brandt,HJIK65574313291212,2023-10-28,1931.19,GBP,Edwards-Martinez,Crypto Purchase,ATM,UAE,1,rapid movement of funds without clear purpose
+126,3527a5c8-c534-4a08-b6f2-4d1c5bb8b9c8,John Phelps,CFZV49035213568044,2021-06-24,43259.04,GBP,Crane Group,Cheque Deposit,Mobile App,Nigeria,1,counterparty flagged in adverse media
+127,3ff6579e-8cd4-490a-bf82-11bc8e52fc42,Brian Leon,DABY32365199410137,2021-02-04,18152.79,USD,Stein LLC,Cash Withdrawal,Branch,US,0,linked to high-risk jurisdiction
+128,7603c36c-f139-4e3c-8aee-25571f5df912,Thomas Hamilton,XMPA66253244720999,2022-02-02,46390.87,USD,"Phillips, Jenkins and Pierce",Cash Withdrawal,Branch,UK,0,counterparty flagged in adverse media
+129,620d4a1f-479f-4628-9674-eb650f9c5300,Curtis Wilkerson,QHUZ80657875985642,2020-03-21,39985.76,EUR,Harper-Johnson,Wire Transfer,ATM,Germany,1,rapid movement of funds without clear purpose
+130,0effd5bd-47eb-440d-874e-48ffcf89569d,Kaitlyn Howard,SHFD33480396522395,2023-01-19,4751.14,GBP,"Johnson, Haynes and Meza",Cash Withdrawal,Branch,Hong Kong,0,rapid movement of funds without clear purpose
+131,f2c84743-9027-4770-a460-d0d2904883c1,William Keith,PRJF70103930870593,2021-02-09,46639.39,USD,Love-Sellers,Cheque Deposit,ATM,Nigeria,0,rapid movement of funds without clear purpose
+132,0f3f0f48-52d6-4779-9e43-79cbd8230076,Kevin Stark,YDQL15691545226752,2024-10-12,12262.17,EUR,"Preston, Austin and Kelly",Wire Transfer,Mobile App,US,0,counterparty flagged in adverse media
+133,2ce3d822-d080-42b8-96c5-6fe7aa604892,Nicholas Phillips,FXAW96902959391725,2020-08-29,37340.0,GBP,Reed LLC,Cash Deposit,ATM,Nigeria,0,counterparty flagged in adverse media
+134,f68c62e6-e2a4-4909-a2dd-22d52afaab7b,Michael Fowler,KOAI33154100676267,2023-03-22,13431.92,GBP,Payne-Garcia,Crypto Purchase,ATM,Germany,0,rapid movement of funds without clear purpose
+135,93fb71d0-dd32-4d9c-89ea-356a7abfcebf,Melissa Martin,CZBJ05411526218159,2025-03-21,43276.5,USD,Bush-Reynolds,Cheque Deposit,Mobile App,UAE,0,counterparty flagged in adverse media
+136,e3c6dedb-9b79-4afa-aa3d-418da754a29f,Anthony Rivera,GNWR84443106987205,2020-01-12,18922.78,USD,Miller-Colon,Wire Transfer,Online Banking,Germany,0,rapid movement of funds without clear purpose
+137,331de35c-7af6-4d41-99a7-b99ba005f5e1,Daniel Little,CPDJ67741862565270,2022-03-29,2278.0,EUR,Marshall-Perez,Cash Withdrawal,Mobile App,Nigeria,0,linked to high-risk jurisdiction
+138,26b07ff6-0fc7-4913-9072-76ea44c07a9a,Mary Miller,LZRN93806868793741,2023-05-11,24816.9,GBP,"Johnson, Duncan and Black",Wire Transfer,ATM,UK,0,rapid movement of funds without clear purpose
+139,9eca381b-fb95-40fc-ad72-ed05924cde09,Travis Cole,FGZG20616329451168,2023-05-19,5075.61,USD,"Nguyen, Hill and Ellis",Cash Deposit,Online Banking,Nigeria,0,linked to high-risk jurisdiction
+140,b34e356a-c95b-41f8-832a-461adf9b7c1f,Kelly Barnes,NEES99119148564679,2025-03-06,3833.93,USD,Johnson-Hill,Crypto Purchase,Mobile App,Hong Kong,1,multiple small deposits suggesting structuring
+141,ae49c079-9bd0-44c7-9e45-455e24d38751,Amanda Preston,KWHB74505444713247,2022-09-23,42631.83,EUR,Daniel-Jacobs,Cash Withdrawal,ATM,Hong Kong,0,rapid movement of funds without clear purpose
+142,361db014-7114-46de-b01c-8db316db80db,Jennifer Washington,QLBQ21486289023303,2020-04-12,43631.91,GBP,Williams-Ward,Cheque Deposit,Branch,US,0,multiple small deposits suggesting structuring
+143,d2d14ef5-5e4c-4fd1-8623-63a932f8dbab,James Leblanc,VAHL79727985524140,2023-04-16,49871.55,EUR,Martin PLC,Cash Deposit,Mobile App,UK,0,transaction inconsistent with customer profile
+144,db6ba39b-36dd-4529-b704-d72fc7a2f280,Danny Clark,UNQA07229034944665,2023-11-27,22239.56,EUR,Robinson-Turner,Crypto Purchase,Branch,UK,0,transaction inconsistent with customer profile
+145,65abc9ff-9fa4-4627-9306-08be8548867b,Adrienne Key,LRUT94417154544432,2024-05-26,14739.05,USD,Yoder PLC,Cash Withdrawal,Online Banking,US,0,counterparty flagged in adverse media
+146,ae46024d-51d0-4ef3-a918-83fc6772fe9f,Alexander Jimenez,JINM60993538758428,2021-07-16,34121.84,GBP,Davis-Anderson,Wire Transfer,Online Banking,UK,0,rapid movement of funds without clear purpose
+147,8f1cb2cc-ceef-4fa8-b9a5-d4d0423701f1,Catherine Frazier,KUCH53465549471709,2024-12-07,31023.55,GBP,"Jones, Preston and Mason",Cash Withdrawal,Online Banking,US,0,multiple small deposits suggesting structuring
+148,87a37f10-61b5-42ed-ae42-3568de14553b,Anthony Dickerson,EGKN97252175250074,2021-10-12,23032.57,EUR,Johnston and Sons,Cash Deposit,Mobile App,UAE,0,linked to high-risk jurisdiction
+149,c79ddb62-c379-44c1-8903-94ea7d54ec82,Lucas Schultz,MNPM00835058300335,2022-08-27,3785.71,USD,Garcia PLC,Cheque Deposit,ATM,Hong Kong,0,multiple small deposits suggesting structuring
+150,10b6a662-2ac1-45ca-8e5d-8f1296b31f4a,Elizabeth Carter,XQTQ56257532603323,2020-03-09,22896.11,USD,"Wagner, Martinez and Dawson",Wire Transfer,Mobile App,Nigeria,1,rapid movement of funds without clear purpose
+151,e0653245-600c-4c71-8990-a647cac8d87e,Patricia Dean,TBVD00167618472304,2023-07-31,28638.94,EUR,"Garcia, Meyer and Dean",Crypto Purchase,ATM,UK,0,rapid movement of funds without clear purpose
+152,d4a5a81e-6b38-4a0a-a31d-260bb362cd55,Kayla Williamson,JDZD73934835642087,2021-10-07,13796.57,EUR,"Fitzpatrick, Rivera and Smith",Cash Deposit,Mobile App,UAE,0,linked to high-risk jurisdiction
+153,1c453357-e829-4a67-96c8-e3d7abf0263e,Maureen Hernandez,CYQC14374470120455,2023-08-16,30392.54,USD,"Wilson, York and Zamora",Wire Transfer,Online Banking,Germany,0,linked to high-risk jurisdiction
+154,a9d1a28e-236d-4176-9a1c-96ae0279e2ab,Erin Kline,TIXC55216674676212,2020-07-01,31449.58,EUR,Garcia PLC,Cash Deposit,ATM,Nigeria,1,multiple small deposits suggesting structuring
+155,adab2c2f-91a6-46da-8d61-39887b90942f,Logan Maxwell,TAVX27716701450899,2021-11-26,36644.75,GBP,"Marks, Stone and Watts",Crypto Purchase,ATM,Hong Kong,0,linked to high-risk jurisdiction
+156,a9660a5a-6ecf-4ed2-9861-c9f39e44e98c,Karen Alvarado,UMER90028772175354,2020-06-05,6694.77,EUR,"Walker, Schneider and Powell",Crypto Purchase,ATM,US,0,rapid movement of funds without clear purpose
+157,71b65ca1-7587-4920-942e-3df03c28f5dc,Joan Gates,OKDP01660880199488,2021-10-04,48372.47,USD,"Powers, Clements and Cox",Crypto Purchase,Branch,Nigeria,0,linked to high-risk jurisdiction
+158,d8253010-3911-4943-910b-f4dc0de4faf4,Justin Harvey,PWVL71130554885102,2024-03-09,37732.16,GBP,Underwood Ltd,Cash Withdrawal,ATM,UK,0,transaction inconsistent with customer profile
+159,41191aa7-1b61-4453-a8c2-094db8b818cf,Chelsea Conrad,MGOZ35160917798270,2024-07-05,13296.48,GBP,"Williams, Mcconnell and Roberson",Cash Withdrawal,ATM,Hong Kong,0,multiple small deposits suggesting structuring
+160,c7f4f4f9-8222-4ad3-aca3-91d47ba16dd7,Cassandra Lane,XEDM99586693465472,2021-03-05,29269.55,EUR,Morrison-Tanner,Crypto Purchase,Branch,Hong Kong,0,transaction inconsistent with customer profile
+161,b3952193-d7d3-49d9-8c85-92338325bd9e,Emily Doyle,RUGG39452288515879,2024-11-07,31015.39,EUR,"Mckinney, Craig and English",Crypto Purchase,Online Banking,Hong Kong,1,rapid movement of funds without clear purpose
+162,d8e8b97c-e0a2-4901-8932-936e88addab1,Adam Rodriguez,MEBV03424420438057,2020-11-14,45478.44,USD,"Parrish, Stevenson and Hancock",Cash Withdrawal,Branch,US,1,transaction inconsistent with customer profile
+163,638e1388-8faf-4d4a-a5a9-9ebcbe0ec2da,Richard Lindsey,JWVB66658004397359,2024-08-25,15287.79,USD,"Morrison, Parsons and Brandt",Cash Deposit,Branch,US,0,linked to high-risk jurisdiction
+164,fbc398d8-2d6b-4882-b2e5-88e94b4f3b2e,Chelsea Thompson,QDMB64842294057202,2022-09-29,19493.43,USD,"Williams, Randolph and Gilbert",Cheque Deposit,Mobile App,Germany,0,linked to high-risk jurisdiction
+165,ca376c36-7d94-4f10-8d18-7b75a971a31f,Heather Bowers,KQHF81826886153355,2023-01-25,44282.15,EUR,Robinson-Goodwin,Cash Deposit,Mobile App,Germany,0,multiple small deposits suggesting structuring
+166,8fb3a134-ff23-46e9-b990-3d9687cec69d,Veronica Smith,VLOH99305616484085,2024-05-16,1732.54,USD,"Griffin, Williams and Villanueva",Wire Transfer,Mobile App,Nigeria,0,multiple small deposits suggesting structuring
+167,15149755-838e-4a61-9200-044b31487df8,Carol Huber,RRAU13361386120750,2020-09-28,5057.8,EUR,Brown LLC,Crypto Purchase,ATM,UK,0,linked to high-risk jurisdiction
+168,d255a4de-9330-4a83-9208-7e208ede9b46,David Hughes,UMNK06180919015814,2022-07-25,48413.52,USD,"Miller, Hubbard and Kim",Cash Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+169,07e3c39a-a925-4745-9276-9c9665262474,Joseph Taylor,MZZR42450882100996,2024-07-26,2623.87,USD,"Arroyo, Torres and Goodman",Wire Transfer,Online Banking,Germany,0,counterparty flagged in adverse media
+170,3634646c-5806-4961-b9d7-07a9e74ed0b3,Matthew Hunt,FFHT43129087814141,2021-09-05,10437.15,GBP,"Carpenter, Lynn and Howard",Wire Transfer,ATM,US,0,counterparty flagged in adverse media
+171,199c8d94-3c0a-484e-a7cd-13cbabda06b2,Benjamin Lee,POKT49299556205336,2022-05-09,241.49,GBP,Taylor-Quinn,Wire Transfer,ATM,US,1,transaction inconsistent with customer profile
+172,7202fae5-767d-4b27-bade-4367e0bd202c,Eric Arnold,FUTC42834110809969,2021-10-23,6676.98,USD,Arnold PLC,Wire Transfer,ATM,UK,1,transaction inconsistent with customer profile
+173,78dbcde3-8a28-4792-bfac-a645e4dc4306,Brittany Long,YSXJ27881658039282,2023-10-18,6425.25,USD,White PLC,Cheque Deposit,Branch,Hong Kong,1,rapid movement of funds without clear purpose
+174,256d4d11-f7bd-4499-9f48-2e7ca8cf4f62,Karen Howard,HYPH14530385677005,2020-11-16,38923.05,EUR,"Schmitt, Schultz and Hill",Cheque Deposit,Branch,Nigeria,0,counterparty flagged in adverse media
+175,8b5a8683-9421-4090-8368-ae93bdedcb7a,Jamie Gray,SUCQ46386557790827,2021-05-29,2263.92,EUR,Jones Ltd,Cheque Deposit,ATM,Nigeria,0,transaction inconsistent with customer profile
+176,2fd90ce1-2676-47ca-b625-fc2047e321c2,Lance Montoya,VHNZ51777392603029,2025-01-14,3135.19,USD,Taylor PLC,Cash Withdrawal,Mobile App,Hong Kong,1,rapid movement of funds without clear purpose
+177,2598f383-9280-4da2-a40b-50e40a086989,David White,MTSU04137977236929,2021-07-19,3767.19,GBP,"Keller, Baker and Ramsey",Crypto Purchase,Online Banking,UK,1,counterparty flagged in adverse media
+178,98b6691b-7416-4e82-ac1f-41ce57b94dfb,Crystal Cruz,DAGQ86291279908811,2024-02-07,31690.53,EUR,"Anderson, Munoz and Carey",Crypto Purchase,Mobile App,Germany,0,rapid movement of funds without clear purpose
+179,adb610f4-c65d-486e-b00f-63efe59fc1c2,Kelly Wood,BWQN37659916247314,2025-02-01,25327.0,USD,"Ortiz, Lopez and Fletcher",Cash Deposit,Branch,Hong Kong,0,counterparty flagged in adverse media
+180,85c53910-93f6-4723-81d2-3a76ca179780,Adam Pena,WZKN51269448695946,2021-09-24,36069.91,GBP,Arnold-Grant,Cash Withdrawal,Mobile App,US,0,rapid movement of funds without clear purpose
+181,8e0eabb7-8f20-45e7-9ec6-46eb2dc09158,Dr. Kenneth Schroeder,MXEV13721386589026,2025-05-29,19996.64,EUR,Brock and Sons,Cash Deposit,ATM,Nigeria,0,multiple small deposits suggesting structuring
+182,6f74e55d-99a9-4f6a-ad05-473278bf46fa,Dennis Wood,TBXM69849027703843,2020-04-14,18777.62,GBP,"Dixon, Hale and Gilbert",Cash Withdrawal,Branch,UK,0,transaction inconsistent with customer profile
+183,3d3fec1b-5c17-4bb5-893b-4d72ac8cdcaf,Vanessa Miller,IYML66938011848955,2022-05-09,21650.64,EUR,Obrien and Sons,Crypto Purchase,Online Banking,Germany,1,counterparty flagged in adverse media
+184,932d1648-6769-40f1-ae01-b9e0746b161a,Christopher Hunter,RCQJ51848947697357,2023-12-02,28128.0,EUR,"Atkins, Olson and Scott",Cash Deposit,Mobile App,UAE,0,rapid movement of funds without clear purpose
+185,fe83c32a-c9e5-4c47-a237-a8c161f6dfbe,Michael Mcbride,NLQR04341651827553,2024-11-17,43417.8,EUR,White-Reese,Cash Deposit,ATM,Germany,0,transaction inconsistent with customer profile
+186,7fbe6bb3-30ae-412d-a8f1-0194ee25356a,Cynthia Allen,IGHG39521117908075,2025-04-12,28938.13,GBP,Vasquez-Galloway,Wire Transfer,Mobile App,US,0,multiple small deposits suggesting structuring
+187,4654e77d-de67-4278-9313-b3a7e5a1c6e4,William Moon IV,HYSE08678085627187,2022-09-07,42284.13,USD,"Smith, Craig and Gray",Cash Deposit,ATM,Germany,0,rapid movement of funds without clear purpose
+188,9cdf0664-5c91-4845-934f-c96d19ca9c1b,Chelsea Baker,IPTK52763655647292,2024-11-24,42273.24,EUR,"Perez, Garcia and Nelson",Cheque Deposit,Branch,Germany,0,multiple small deposits suggesting structuring
+189,db370ca7-6ea5-4341-8e2a-c3ff3c5dba42,Charles Haley,EPZA26728857448906,2020-11-03,1544.76,USD,"Martin, Lewis and King",Crypto Purchase,ATM,UAE,1,linked to high-risk jurisdiction
+190,7329af6e-18a7-4d94-a13e-a66dd6c6d997,Debbie Ward,RZIL06159399824558,2024-02-23,28359.42,USD,"Griffin, Miller and Austin",Cash Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+191,2514c7ce-f4e3-4f7b-a1b7-e3d876b874d3,Margaret Mcfarland,NUTS61125355449647,2023-02-02,4678.71,EUR,"Matthews, Sheppard and Gutierrez",Wire Transfer,Mobile App,Nigeria,0,linked to high-risk jurisdiction
+192,20029d9f-05e9-4407-9aad-a0b12f132a6d,Mary Shepard,WXCG26111780068114,2025-04-04,18565.65,EUR,Miller Group,Crypto Purchase,Branch,UK,1,counterparty flagged in adverse media
+193,bcd2e8eb-3f55-40cd-bab7-127e4f32ea54,Mark Anderson,FABV55778487282997,2025-05-14,2583.15,GBP,"Fields, Elliott and Mills",Crypto Purchase,Mobile App,Hong Kong,0,counterparty flagged in adverse media
+194,e8af301f-4f45-46f7-88a6-13b4a3b81f92,Joshua Ballard,OJLN42400825478077,2022-07-19,22158.0,USD,Cannon LLC,Wire Transfer,Branch,UAE,0,multiple small deposits suggesting structuring
+195,01d909b4-cbf8-429e-bb30-ee9798d53cf5,Chelsea Khan,NMHF66341638944846,2021-08-07,33943.07,EUR,White LLC,Cash Withdrawal,ATM,UK,0,counterparty flagged in adverse media
+196,9e2383d0-7491-4c14-a30b-669c1c405045,Michael Vasquez,KAEB80214427031207,2021-11-05,2833.62,GBP,Fisher-Floyd,Crypto Purchase,Online Banking,US,0,multiple small deposits suggesting structuring
+197,76b40672-5f13-410b-bf7a-884d7f96dd35,Amanda Miller,YEBI61872346013673,2020-04-14,16473.31,GBP,Murray Inc,Cash Withdrawal,Mobile App,US,1,counterparty flagged in adverse media
+198,355cca9c-fb6b-41dc-aa7f-7e0685695f97,Michael Collins,KFUX08814743503136,2022-10-05,35213.2,EUR,Jackson LLC,Cheque Deposit,ATM,UK,0,transaction inconsistent with customer profile
+199,ca0553a2-6553-415f-9ea1-5b0f95aeb18b,Wayne Perkins,WPWT25132719500528,2020-11-29,21867.36,USD,Freeman LLC,Cash Deposit,ATM,Germany,0,rapid movement of funds without clear purpose
+200,a50784cb-c9df-401e-8ef0-0de1fb4f1972,Renee Gonzales,GAWM52407784873928,2022-12-16,35504.0,USD,Oconnor-Hill,Crypto Purchase,Branch,Nigeria,1,multiple small deposits suggesting structuring
+201,dc4db762-ea1a-47d2-9943-16bbd4d353a5,Andrea Moore,JIRL70862095935186,2021-08-12,8676.47,EUR,"Vega, Cannon and Moore",Cash Withdrawal,ATM,UK,0,transaction inconsistent with customer profile
+202,a41247a2-68e8-4311-9295-ea96487b25d7,Brent Hopkins,BEFB31731096789940,2023-02-12,12241.49,EUR,Obrien Inc,Cash Withdrawal,Branch,Nigeria,0,multiple small deposits suggesting structuring
+203,356fdc0a-ebc8-46b7-ae22-4f7003599c6d,Tanya Collier,OZUB58650948014138,2020-10-28,11156.45,GBP,Hardy PLC,Cash Deposit,Branch,Germany,0,multiple small deposits suggesting structuring
+204,86b4852c-3170-46b9-b080-7a5d62a50eec,Laura Meza,RXRN19576122868528,2025-02-06,17619.88,EUR,Mahoney-Orr,Wire Transfer,Online Banking,UK,1,linked to high-risk jurisdiction
+205,531c8812-ff31-450a-bdd0-84a18cd2216f,Jennifer Schultz,XKTH98368457760049,2020-02-20,8757.6,GBP,"Taylor, Zamora and Smith",Cash Deposit,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+206,db107e7f-36fe-40b4-b8cd-9122fc0145e1,Raymond Harding,IRQR99210752245933,2022-03-07,38017.87,USD,Davis-Ross,Cheque Deposit,ATM,Hong Kong,0,rapid movement of funds without clear purpose
+207,13c37b5d-bbf8-4a91-b7a9-f824eafa4d5b,Rebecca Thompson,WWSD94096105566139,2020-02-05,3507.48,USD,"Waters, Reyes and Torres",Crypto Purchase,ATM,Germany,1,counterparty flagged in adverse media
+208,909e21ba-8a38-45aa-91be-ba8e0a8aeb94,Jonathan Walker,BVXM79981364622517,2024-11-10,3802.11,USD,"Williams, Ross and Miller",Cash Withdrawal,Branch,UK,0,multiple small deposits suggesting structuring
+209,b2a7a475-c619-4773-af3a-cf3380777ac5,Chad Hansen,PMUS38983314659116,2023-08-08,3928.88,GBP,Bailey-Flores,Cheque Deposit,Mobile App,Nigeria,0,transaction inconsistent with customer profile
+210,c509d558-0632-4b36-a7c8-f0c59808552c,William Jensen,ZOTE70335211039240,2022-12-02,22541.71,EUR,"Brock, Torres and Ruiz",Wire Transfer,ATM,Germany,0,linked to high-risk jurisdiction
+211,89bab9c8-bd71-4da3-b581-a63254f5df70,Joshua Christensen,RPTX20698042043940,2023-12-15,47890.35,USD,"Landry, Jones and Guerrero",Cash Deposit,ATM,Hong Kong,1,linked to high-risk jurisdiction
+212,a8fc5690-e9b1-44a1-9a22-1b85a9b92a1d,Brian Carter,UMHM81579812387800,2022-02-07,2053.19,EUR,"Torres, Burns and Garner",Cash Withdrawal,Mobile App,Germany,0,linked to high-risk jurisdiction
+213,5a16f9d9-af2f-4773-98c6-915804b40ac9,Eric Ferrell,QIZB46084325621689,2025-04-27,18258.51,USD,"Perez, Allen and Hernandez",Cash Withdrawal,Mobile App,UAE,0,transaction inconsistent with customer profile
+214,9af97493-e8e4-4b31-8ff8-5111f8751fd4,Joshua Clark,ESRV32482629251881,2021-07-26,39482.42,EUR,Franco-Thomas,Crypto Purchase,Branch,UAE,1,rapid movement of funds without clear purpose
+215,e15052f3-5195-4000-83f3-8c8c078c3875,Tonya Turner,XUXI23122099499939,2021-12-22,14278.93,EUR,Mcdaniel LLC,Cheque Deposit,Online Banking,UAE,1,linked to high-risk jurisdiction
+216,7a029a6d-c7a2-4171-b02a-06ee14588063,Ryan Harrison,ULFM77223306046333,2020-07-24,45845.65,USD,Ho Group,Cash Withdrawal,Online Banking,Germany,0,transaction inconsistent with customer profile
+217,b017c533-7d6c-45c3-9df7-9a27ddfc2a92,Jim Wright,MYBT65699988081770,2022-02-02,15548.14,USD,"Medina, Terrell and Williams",Crypto Purchase,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+218,a1722ee3-c3e1-447c-8420-e0d8632c817e,Cheryl Gonzales,JYJO26490827718129,2024-08-24,4763.3,EUR,Long LLC,Cash Withdrawal,ATM,UK,0,linked to high-risk jurisdiction
+219,74246baa-2dca-4c82-8660-a3e9736d417c,Michelle Harris,OCIK21117518689268,2023-03-28,47563.35,USD,Tate LLC,Cash Withdrawal,Online Banking,US,0,linked to high-risk jurisdiction
+220,dcd81a8b-a8d6-4af6-9f0d-def190c40e45,Sean White,WBNJ47421230940777,2024-08-15,3950.54,GBP,Franklin Group,Cheque Deposit,Branch,Hong Kong,0,counterparty flagged in adverse media
+221,a8d3110e-96bf-4e6e-b785-0b5c3ce5988c,Jason Miller,TAHR49830220502099,2022-07-16,6639.35,USD,Knapp-Williams,Wire Transfer,Online Banking,US,0,counterparty flagged in adverse media
+222,294d43ed-2da1-4fda-be65-6dcc6abdb05a,Lisa Holt,TSZR27950145561681,2022-06-28,40471.28,GBP,Taylor-Neal,Cash Withdrawal,Branch,Nigeria,0,linked to high-risk jurisdiction
+223,69ec09d5-86ec-4d99-9447-029046404b2a,Melissa Salazar,DSXU81794695489952,2025-03-23,48482.47,EUR,"Crawford, Daniel and Jimenez",Crypto Purchase,Mobile App,US,0,multiple small deposits suggesting structuring
+224,9c02040d-e237-4877-ae0e-6673ced7cd17,Dylan Lee,DAOU13966055830344,2020-07-29,48283.27,USD,Evans-Pierce,Wire Transfer,ATM,Hong Kong,0,rapid movement of funds without clear purpose
+225,af92ef22-1d24-47e2-8191-d19dc45c3fbb,James Carroll,AFGK57702727857608,2022-07-19,23137.83,USD,"Hardy, Stewart and Herrera",Cash Withdrawal,Mobile App,US,0,counterparty flagged in adverse media
+226,54eb8e20-af7c-4d2b-93d0-54e43550b07e,Stacy Gomez,EIAK68299629145046,2020-09-26,7006.09,USD,Wiley-Watson,Cash Deposit,Mobile App,UAE,0,transaction inconsistent with customer profile
+227,3754f16f-4d79-432c-b362-d408d4575305,Carrie Brooks,BYGC78078235784521,2024-05-22,35598.91,EUR,"Haney, Harris and Johnson",Cash Deposit,ATM,UK,0,multiple small deposits suggesting structuring
+228,85b864d4-dd64-4387-b6b3-8fbc6338fb29,Eric Williams,TCKO01840943533448,2022-09-18,22521.03,EUR,Lambert-Nelson,Wire Transfer,Mobile App,UK,0,linked to high-risk jurisdiction
+229,03e7dd21-1d4d-46d6-860d-113d2851a8be,Kristin Garcia,RLRK42493214958702,2020-03-31,40853.49,USD,Berger-Williams,Cash Deposit,Mobile App,UK,0,multiple small deposits suggesting structuring
+230,6d2cdbf9-160b-4ed4-8dc5-d42e6233960a,Michael Vance,UWWO95453817921717,2022-08-22,11865.33,GBP,"Newman, Miranda and Ruiz",Crypto Purchase,Online Banking,UK,0,transaction inconsistent with customer profile
+231,dc70ce22-24ca-41b8-b94a-97fdf28bf846,Deanna Cox,FWVK57701715772459,2024-11-20,41974.9,EUR,Romero Group,Crypto Purchase,Online Banking,US,1,rapid movement of funds without clear purpose
+232,1b63205f-cbf8-4149-b6da-99cdd14b256c,Matthew Sparks,ROMS63938276153966,2024-10-28,34833.99,GBP,Stephens-Young,Cash Withdrawal,Mobile App,Germany,1,transaction inconsistent with customer profile
+233,bd472885-13f0-433f-ab6b-3f08a9a0f4ef,Laura Tucker,STOK81724619196570,2020-10-08,1048.29,GBP,Montoya PLC,Wire Transfer,Mobile App,UK,0,linked to high-risk jurisdiction
+234,cf51a203-a2d9-49ba-8146-ed52e73bc913,Charles Hernandez,RJMT97335494651909,2024-05-04,15127.44,GBP,Abbott-Phelps,Wire Transfer,Mobile App,Hong Kong,0,rapid movement of funds without clear purpose
+235,8c83bc68-e6ac-459a-9e85-643c0ffa2366,April Castro,LDJA36965666683272,2021-08-07,3234.08,USD,"Cruz, Middleton and Larsen",Cheque Deposit,Branch,Hong Kong,0,linked to high-risk jurisdiction
+236,df6b9b3f-ff59-4778-89d9-3a08277e0fbc,Brandy Jones,AEXP62126796927868,2023-10-30,35955.36,USD,Kelly-Lopez,Cash Withdrawal,Branch,Germany,0,counterparty flagged in adverse media
+237,7f8736f1-93f3-4702-81e6-ee9a9ac55023,Cynthia Shaw,NRSL00975197128478,2020-08-31,20886.72,EUR,"Wu, Davis and Kennedy",Cash Deposit,ATM,UK,0,counterparty flagged in adverse media
+238,ab310bfe-f5dd-4f92-a9ea-a9ffbddf2416,Mark Yates,JTBK80778795654420,2025-01-30,25415.65,EUR,"Torres, Glover and Green",Cheque Deposit,Branch,Nigeria,0,transaction inconsistent with customer profile
+239,2b48c6e6-9401-4dfe-b921-0c7ca119ceee,Mary Carter,XTAJ71281442944401,2025-02-19,31819.97,USD,Kent Ltd,Crypto Purchase,Branch,UAE,0,multiple small deposits suggesting structuring
+240,5ea909ef-7257-4cb6-a8be-6c8026b0d2c9,Debbie Haynes,PFZQ05129276637239,2022-12-08,12132.18,EUR,May Inc,Cash Deposit,ATM,US,1,counterparty flagged in adverse media
+241,661423a7-76c9-4eb2-aae7-dc190d722918,John Vaughan,RHMV67428604765801,2024-07-08,16993.51,EUR,"Gomez, Richard and Bishop",Wire Transfer,Mobile App,Hong Kong,0,linked to high-risk jurisdiction
+242,55c06c8e-45c8-4f41-9bbd-3290a6edcadd,Robert Scott,SMOY39385258001061,2024-06-19,40593.73,GBP,Jennings LLC,Cash Withdrawal,Branch,UAE,0,linked to high-risk jurisdiction
+243,407c4370-4886-474c-b9aa-06f5382bab11,Alexander Davis,TVGT11192692124471,2025-06-07,44300.94,USD,Livingston-Hill,Crypto Purchase,Mobile App,Germany,0,transaction inconsistent with customer profile
+244,aae6787e-e744-4a30-b135-6d676d4ec8a4,Erica Martin,CIYB66504427173962,2025-06-28,37689.22,GBP,Rodriguez-Fernandez,Crypto Purchase,ATM,UK,0,multiple small deposits suggesting structuring
+245,a4b1cf6a-9d2c-451b-b7e8-2d716e66a273,Jeremy Green,BCCS47072006425690,2024-05-20,13733.51,USD,"Case, Henry and Graham",Cash Withdrawal,Mobile App,Hong Kong,0,rapid movement of funds without clear purpose
+246,cff14c0e-c7eb-4d43-ba4e-f72fd8139af7,Kimberly Smith,WYPD98554601585174,2025-07-05,17017.93,GBP,Thompson Inc,Cash Withdrawal,Mobile App,UAE,0,counterparty flagged in adverse media
+247,30e59543-a925-4e85-a258-8ce9f7aeede8,James Rodriguez,WLPC73203093761847,2024-07-16,13409.36,GBP,Levy-Smith,Cash Withdrawal,Branch,Nigeria,0,linked to high-risk jurisdiction
+248,c9abda91-5674-49e2-8e59-95aa56db638a,Jennifer Lewis,UVQO82931027079032,2020-02-14,27319.17,USD,Chen LLC,Cash Deposit,Branch,UAE,0,multiple small deposits suggesting structuring
+249,74c88361-18e8-44e9-8b2f-bbc3d21bf733,Sara Brown,DDPT93136565198253,2020-05-21,22351.2,EUR,"Thompson, Brown and Hill",Cash Withdrawal,Online Banking,Hong Kong,0,rapid movement of funds without clear purpose
+250,b24070ca-2b05-4167-aa47-8ddfc1eecd7a,Christopher Sanchez,SBED96207100219467,2021-01-29,2213.52,USD,Thomas LLC,Cheque Deposit,Mobile App,UAE,0,transaction inconsistent with customer profile
+251,3d3fbbec-697a-4294-b34e-ab1085e9054f,Lisa Johnson,FWPT14560833181958,2024-04-25,3844.55,EUR,Marshall Ltd,Cash Withdrawal,ATM,Germany,0,linked to high-risk jurisdiction
+252,0d95ee72-46c3-4497-b546-9cb1a8c9aa31,Robert Jennings,PPFF00543645970108,2021-06-30,47644.19,GBP,Floyd Group,Cheque Deposit,Mobile App,UK,1,linked to high-risk jurisdiction
+253,e523e8a9-1223-4906-9db6-710183d0bae7,Jeremy Riley,NGXV53153136363179,2024-02-14,38947.92,USD,Zamora and Sons,Crypto Purchase,Mobile App,Germany,1,linked to high-risk jurisdiction
+254,747a4829-9c03-465c-ad8a-028c3756999b,James Ellis,GULI35209042177625,2021-11-14,33985.2,USD,Munoz-Clarke,Crypto Purchase,Mobile App,UK,0,counterparty flagged in adverse media
+255,e7d3f770-9c8d-4ade-b3e8-16b5a353ea98,Wayne Wyatt,CNQP39774063356939,2021-04-07,18410.8,USD,"Villanueva, Butler and Williams",Crypto Purchase,Online Banking,UK,1,linked to high-risk jurisdiction
+256,c4c36368-bbc5-4a50-b87c-b0d3fdc419b2,Jessica Foster,ZZWD77318063254310,2024-01-30,25002.29,USD,"Torres, Warner and Hodge",Cheque Deposit,Branch,UAE,0,rapid movement of funds without clear purpose
+257,f9f6b641-063f-461e-956a-bfdfbf4e2e46,Raymond Sawyer,MFZL70165804649893,2020-09-08,10807.06,EUR,"Gilmore, Fitzgerald and Brown",Crypto Purchase,Mobile App,US,1,transaction inconsistent with customer profile
+258,5d2e7b90-acb6-4e81-a8f6-0796f200a32c,Ashley Diaz,TBLL28183253817933,2022-09-22,22656.93,EUR,Hurst-Gordon,Cash Withdrawal,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+259,1038f676-0df1-472a-86f2-ff386c451540,Jesse Mason,DPWR84795137116241,2020-12-05,33425.21,EUR,Hill Ltd,Cash Deposit,ATM,UAE,0,linked to high-risk jurisdiction
+260,dfff8cea-2687-4a98-bf0f-666225e050f6,Tristan Johnson,NVRE75670431038569,2022-12-01,39705.45,EUR,"Lucas, Nguyen and Watkins",Wire Transfer,Branch,US,0,linked to high-risk jurisdiction
+261,8c68720e-d787-463d-87b8-f95cb265a6c2,Eric Anderson,ZJFZ43754025472928,2022-06-05,39539.62,GBP,Mcpherson Ltd,Crypto Purchase,ATM,Nigeria,0,counterparty flagged in adverse media
+262,cb618d75-aa96-4dfb-a79b-265ab15f3994,David Williams,KSEO45238055257828,2022-07-25,6575.58,GBP,Knapp Group,Cash Deposit,ATM,Nigeria,0,rapid movement of funds without clear purpose
+263,2537e0d6-c4bd-4b59-bfd9-c96fee5a8856,Tanya Moore,XRQK47492975170281,2022-08-15,26332.21,USD,Morales and Sons,Cheque Deposit,Branch,US,0,transaction inconsistent with customer profile
+264,538cc0ca-17ac-47e9-9b7e-24ca722b4439,Martin Silva,HZYI30187186375998,2020-06-23,22553.73,EUR,"Ward, Hernandez and Nash",Cheque Deposit,ATM,US,0,counterparty flagged in adverse media
+265,031eef96-5f71-4cc4-a2d8-46d05ea011cd,Gregory Madden,RCGX76742662991234,2024-01-14,32025.72,GBP,"Hatfield, Jones and Choi",Wire Transfer,Mobile App,Germany,0,transaction inconsistent with customer profile
+266,01b1c626-16a4-4bfa-a032-9ee6c190b0cf,Thomas Perry,ROWS23264870494787,2021-11-28,41586.4,EUR,Moody and Sons,Wire Transfer,ATM,US,1,linked to high-risk jurisdiction
+267,a3fb6d0b-f4be-48b4-8cd7-e6f7433ecd2c,Kaitlyn Valdez,JNFP30147195979647,2021-01-06,17366.55,EUR,Hunt-Johnston,Crypto Purchase,Branch,UAE,1,counterparty flagged in adverse media
+268,94e74f26-29b0-4b37-8271-0779d864465a,Francisco Johns,ELFB45650448183219,2021-06-03,13795.11,EUR,"Morris, Stewart and Kirk",Crypto Purchase,Branch,Germany,0,counterparty flagged in adverse media
+269,af793d4a-457e-45cb-8d13-1338ccc4c0a9,Heidi Ferguson,LEAE84576521328338,2025-03-20,47086.19,GBP,"Guerra, Fox and Patel",Wire Transfer,ATM,Germany,1,transaction inconsistent with customer profile
+270,cd75e6de-c19d-4186-b3c7-a1a88d15baef,Joe Jones,EAPL45279852401322,2021-12-04,4153.02,EUR,Martinez-Anderson,Cheque Deposit,ATM,Hong Kong,0,counterparty flagged in adverse media
+271,c355853e-b0d9-451c-acc0-067f141f746e,Angela Hampton,YNBG10890714014011,2025-02-12,20887.68,EUR,Matthews and Sons,Cash Deposit,Mobile App,Hong Kong,0,multiple small deposits suggesting structuring
+272,077d8688-59fe-4c45-abac-7bf82f4ddc9b,Ryan Mcmahon,SLLF89389119083342,2024-07-26,24198.95,EUR,Beltran Inc,Cash Withdrawal,ATM,Nigeria,1,transaction inconsistent with customer profile
+273,8112f0ff-eba4-4463-b6c9-b657ec9a799e,Karen Wolfe,FOVD25663836151718,2021-02-26,7988.21,USD,Farmer-Bush,Cash Withdrawal,Mobile App,US,0,linked to high-risk jurisdiction
+274,150e3388-0a65-42a5-b8dd-f15d8ea035f0,Brian Campbell,TXJV73864631752071,2023-05-16,15697.87,EUR,Mills-Rhodes,Crypto Purchase,ATM,Nigeria,1,multiple small deposits suggesting structuring
+275,668f5032-6512-4d2e-a4b3-bc8e1e850f80,Vanessa Figueroa,FCLG53961367499465,2024-01-18,25797.51,GBP,"Morrison, Sullivan and Washington",Crypto Purchase,Online Banking,Nigeria,1,rapid movement of funds without clear purpose
+276,7462f144-c49b-4e62-a5ba-4f0347656069,David Crawford,UEAD01702695249911,2025-08-15,12471.15,GBP,"Saunders, Sparks and Harris",Cash Deposit,ATM,Nigeria,0,rapid movement of funds without clear purpose
+277,813a3aa5-7d81-4c21-bf76-4fcea97ef131,Greg Heath,RAYB61675677002842,2024-03-06,12488.69,GBP,Taylor-Baldwin,Crypto Purchase,ATM,US,0,rapid movement of funds without clear purpose
+278,91a07ef2-1c00-4554-8396-3bf97cc9d887,Mary Jennings,SPPR28064796954500,2025-01-08,49798.87,USD,Anderson LLC,Cash Withdrawal,ATM,Nigeria,1,rapid movement of funds without clear purpose
+279,957edc3c-bdf7-44c8-8f3e-e4aa594ffd27,Steven Peterson,DNLL65033349114152,2020-03-02,25321.68,GBP,"Nguyen, Murray and Boyer",Wire Transfer,ATM,UK,1,rapid movement of funds without clear purpose
+280,6bd1f826-e6c2-4bb7-83c7-4cbe916baf87,Michael Chapman,KMSM59171357852945,2023-09-16,29916.19,EUR,Crawford Inc,Cash Withdrawal,ATM,Germany,1,transaction inconsistent with customer profile
+281,36cdf42f-892c-4b33-99af-8224d7232ce3,Anthony Davies,MZHT19195419876351,2025-07-17,21603.3,USD,Wagner-Evans,Crypto Purchase,Mobile App,UAE,1,transaction inconsistent with customer profile
+282,33383ec9-5037-4669-8a3a-0129a9d84c4f,David Robertson,VYRF08297374896908,2021-09-15,28557.05,GBP,Ford-Allen,Crypto Purchase,ATM,UK,0,rapid movement of funds without clear purpose
+283,4cdedddb-c3f9-478c-af70-4164bf164454,Jennifer Dalton,CUGN44249363123034,2023-12-13,38243.77,USD,Castro-Graham,Cheque Deposit,Branch,US,0,rapid movement of funds without clear purpose
+284,33b5a667-0979-43a0-a7d9-0c1ba59caeed,Chad Green,ZIVR20700159416516,2021-03-12,18722.6,USD,Rodriguez Ltd,Cheque Deposit,ATM,US,1,counterparty flagged in adverse media
+285,859f02bb-1ee2-4f39-aed4-db8980104995,Lauren Hampton,QIPC39155963632123,2022-05-02,20129.22,GBP,Ortiz-Roy,Cash Deposit,Branch,US,0,rapid movement of funds without clear purpose
+286,5fecaa6e-8891-4cf5-bd88-23d20e512083,Ashley Gardner,PVHI25754090034864,2025-06-08,26014.7,GBP,"Cox, Burnett and Martinez",Cheque Deposit,Online Banking,UAE,0,multiple small deposits suggesting structuring
+287,71414f58-db8e-435b-bc83-861eddf0a0a2,Theodore Long,IJCY34327560417765,2023-08-05,8208.85,EUR,Holloway Ltd,Crypto Purchase,ATM,Germany,0,counterparty flagged in adverse media
+288,5a1341e7-10fd-4164-819f-239342ceef41,Nicholas Kelley,KOWA02720634591123,2024-05-23,24543.35,EUR,"Booker, Rivas and Hines",Crypto Purchase,Mobile App,UK,0,transaction inconsistent with customer profile
+289,690a7b80-af8d-488d-9811-70c1d8d2660e,Emma Mendoza,XEIF95431652669300,2024-10-01,48996.91,EUR,"Salazar, Perez and Davis",Crypto Purchase,Branch,Germany,0,counterparty flagged in adverse media
+290,b385d9de-4304-48b5-b2c1-92f176617a3b,Amber Williamson,TIEC52910867713334,2022-06-13,28923.96,EUR,"Snyder, Anderson and Gates",Cash Deposit,Mobile App,US,0,counterparty flagged in adverse media
+291,d2f77d5d-fec5-4a47-b72f-5f47999f0691,Michael Barnes,NZEA44397359710725,2023-05-20,38752.85,USD,"Lewis, Reyes and Henderson",Wire Transfer,Online Banking,UK,0,transaction inconsistent with customer profile
+292,18643b6a-12b3-45eb-8198-002998e1d54c,Amy Galvan,PLTV90048964652809,2021-07-11,9620.14,USD,Jackson-Vasquez,Crypto Purchase,Mobile App,US,0,linked to high-risk jurisdiction
+293,21c57a88-77d4-48ea-a0bd-d76556d44952,Michael Hamilton,IDKB27456449485625,2024-03-06,20577.83,EUR,Peters Ltd,Cash Withdrawal,Branch,Hong Kong,1,linked to high-risk jurisdiction
+294,0d9ff83d-70a3-4883-8c58-2872a2fba345,Anthony White,PIFW76170758777121,2022-12-22,28088.25,EUR,Harris LLC,Cash Withdrawal,Mobile App,UAE,0,rapid movement of funds without clear purpose
+295,bffbd93b-2b15-419e-95bf-85f32e3f674c,Denise Macdonald,SGSA89261371504165,2025-01-08,45615.0,USD,Hood and Sons,Cheque Deposit,ATM,Hong Kong,0,multiple small deposits suggesting structuring
+296,d4a8b45a-75d1-4776-94c0-8f6d076451d3,Karen Fuller,ITVA50975923045018,2025-02-14,30542.82,GBP,Davis-Scott,Wire Transfer,ATM,Germany,0,multiple small deposits suggesting structuring
+297,dd926cbf-c558-4a17-b70d-78a03d75e423,Alex Clark,MYMJ21476492515837,2023-10-15,38581.6,EUR,Alvarez-Hart,Wire Transfer,Mobile App,UAE,0,counterparty flagged in adverse media
+298,6c2b5781-c1a9-4ee2-9718-cfde6c4e5a8c,Lisa Hamilton,NCBQ57327881476174,2021-04-06,46691.65,EUR,Sutton LLC,Crypto Purchase,ATM,UK,0,counterparty flagged in adverse media
+299,6d7fd4e2-85e9-4c6c-bfa7-c199d76f0813,Anthony Jones,BQDQ66179454918017,2021-07-11,19046.74,USD,Cameron Inc,Crypto Purchase,Online Banking,UAE,1,transaction inconsistent with customer profile
+300,b4522738-e073-49de-aa8f-7654155287c7,Kevin Gibson,VOTZ45232194168006,2020-12-28,17383.54,USD,Jackson Group,Crypto Purchase,Mobile App,US,0,counterparty flagged in adverse media
+301,de68666d-67b4-4520-b11a-369675cd3e5c,Natasha Swanson,JTTL64122031030372,2025-07-11,13629.52,EUR,Graham Ltd,Crypto Purchase,Online Banking,UK,0,counterparty flagged in adverse media
+302,30dfc50c-89e0-4b89-8a3e-3238dbb24c33,Randy Hernandez,NADF27770793349605,2020-01-25,12040.18,GBP,Mccoy Ltd,Cheque Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+303,d93eea4d-6a6a-442b-babf-a7ef6e89a7a8,Kenneth Simon DVM,BPMP89973080695814,2025-07-07,20723.74,EUR,Small-Wilson,Cash Withdrawal,Branch,Hong Kong,0,transaction inconsistent with customer profile
+304,58c58875-a56c-4a56-b05f-f9c39f690cde,Jeffrey Martin,XGPL73839597246657,2021-05-18,48229.49,GBP,"Clark, Vazquez and Miller",Cash Withdrawal,Mobile App,Nigeria,0,multiple small deposits suggesting structuring
+305,331165e0-2c5c-4e54-a10c-78d97b9ea9eb,Johnathan Leon,PJHG80054522801561,2025-04-02,16126.27,EUR,Martinez and Sons,Cash Deposit,Branch,Hong Kong,0,counterparty flagged in adverse media
+306,571f7cdb-fe60-4fde-8200-a1aa7c826fbe,Patricia Carrillo,RIEW89107711991808,2020-11-23,36960.46,GBP,Soto and Sons,Wire Transfer,Mobile App,US,0,transaction inconsistent with customer profile
+307,ba751921-2833-48ea-9c94-563ae9365d1b,Jeremy Hunter,XDEU55213760375482,2020-09-21,49858.87,USD,Watson-Fischer,Cash Withdrawal,Online Banking,Hong Kong,0,multiple small deposits suggesting structuring
+308,3ed5e52e-aa3d-4111-a123-01935c532042,Paul Fisher,HEZN66785072081155,2023-06-01,43849.48,GBP,Hamilton Group,Crypto Purchase,Branch,UAE,0,counterparty flagged in adverse media
+309,ec2a322b-a901-4e33-897e-f98dc25a6eb3,Stephanie Brown,UWZV84668455048926,2023-10-18,26263.49,GBP,"Harris, Stephens and Kramer",Cheque Deposit,Mobile App,UAE,1,transaction inconsistent with customer profile
+310,58625813-b28d-4506-b130-5648a6ebe702,Rachael Sullivan,GJCB85628843188485,2025-05-29,16601.14,EUR,Johnson PLC,Cash Withdrawal,ATM,Hong Kong,1,multiple small deposits suggesting structuring
+311,d50cf57e-3dc8-419c-8239-850b97ae50f0,Molly Benitez,DXBL48510174907539,2024-10-23,39559.31,EUR,"Kline, Burton and Ferguson",Wire Transfer,Online Banking,Germany,0,rapid movement of funds without clear purpose
+312,4c987a1b-59af-41d1-bbdc-cce09875e4da,Richard Espinoza,VEWM83158935712661,2020-10-13,41366.79,EUR,Coleman and Sons,Crypto Purchase,Branch,Nigeria,0,linked to high-risk jurisdiction
+313,13fc927f-7237-4f5b-b6fc-1c4679ebb8bb,Joseph Chapman,QYMI97677622827728,2024-07-01,49086.09,USD,Benson Group,Crypto Purchase,Online Banking,UK,0,linked to high-risk jurisdiction
+314,2826a561-bf1a-41d7-8858-f527792dd499,Jaclyn Crane,TNDD59408215454470,2021-03-19,22392.1,USD,Bowers Group,Crypto Purchase,ATM,Germany,0,transaction inconsistent with customer profile
+315,4e1f39be-e4ed-4295-afd3-7a6d0c746518,Cindy Fuentes,PADR51067949756792,2021-03-06,13151.5,USD,"Fields, Gill and Contreras",Wire Transfer,Branch,Hong Kong,1,multiple small deposits suggesting structuring
+316,53415fe2-ba55-4e35-9dc8-d27b2623b91a,Mario Hanson,MHMK80741209481813,2025-04-06,8069.87,EUR,"Ray, Brown and Hudson",Cheque Deposit,ATM,Hong Kong,1,multiple small deposits suggesting structuring
+317,80acefb5-79d0-4e2b-8024-9b51307c3f63,Barbara Mayer,FAIZ33971895690705,2023-09-19,18440.44,GBP,Perry PLC,Wire Transfer,Online Banking,Nigeria,1,counterparty flagged in adverse media
+318,174d6b87-41d6-476a-a1cb-78c3513ff9a9,Brett Jackson,EFIY12462095200461,2022-09-21,18743.88,EUR,Gutierrez LLC,Cheque Deposit,Mobile App,Germany,0,linked to high-risk jurisdiction
+319,d3e6dc21-f10b-494d-a021-a15b4207fb51,Amber Allen,TSHP88614057861706,2025-05-22,38116.8,EUR,Mcintyre Inc,Cheque Deposit,Branch,Germany,0,multiple small deposits suggesting structuring
+320,960f69fc-f6a6-46ee-8dd7-e05244e7a702,Danielle Peters,ZEJS67183258238687,2020-05-09,3997.33,EUR,Hess PLC,Cash Deposit,Branch,Germany,0,linked to high-risk jurisdiction
+321,2ad98682-f8da-4a79-a72e-dd5f4a0c408d,Timothy Olson,TIVM53984028914161,2021-03-09,28677.81,GBP,"Hawkins, Ramirez and Reynolds",Wire Transfer,ATM,Germany,0,linked to high-risk jurisdiction
+322,cd539417-f519-4ab9-813b-e64b9c4624d3,Michael Cooper,IYWO43553795020970,2020-01-30,35874.21,USD,"Thompson, Peters and Horton",Cash Deposit,Mobile App,UK,0,counterparty flagged in adverse media
+323,89c2fba5-648d-44c0-8330-ec147d2d93e8,Shawn Curtis,RAVO15695620175370,2021-11-19,20829.69,EUR,"Smith, Campbell and Morse",Cash Deposit,Mobile App,Hong Kong,0,transaction inconsistent with customer profile
+324,d0f7c7b0-1708-4bbd-b106-e8ce5b9a289a,Elizabeth Robbins,HPLB47930361498728,2021-08-25,19857.84,GBP,"Rodgers, Chambers and Morrison",Wire Transfer,Branch,UK,0,transaction inconsistent with customer profile
+325,20d4c165-9691-445d-90bb-794e2cef7557,Bethany Mahoney,HQXZ43089487060566,2022-05-01,27104.06,GBP,Frazier Group,Cash Deposit,Mobile App,UK,0,linked to high-risk jurisdiction
+326,c24f3f4c-846a-42e6-9c89-6b2a7eddfc17,Nathan Williams,NROK06351903613325,2022-08-23,38471.71,EUR,Garrett Inc,Cash Withdrawal,ATM,Nigeria,0,rapid movement of funds without clear purpose
+327,cedcf5bf-6e94-44ab-badf-14580722ab3c,Robert Mcconnell,IHDP35058319971791,2020-09-22,18844.71,EUR,Rangel Group,Cheque Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+328,b1804803-d902-4a2c-a3dc-8702503314b1,Cameron Ellison,OBJT61108046619639,2025-08-11,9005.83,EUR,"Smith, Reyes and Pope",Cash Withdrawal,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+329,19ed59a5-9e85-44d4-9ec6-20e0e143a0ad,Timothy Logan,OQKS31109193928456,2024-02-04,37833.35,USD,"Oliver, Lopez and Taylor",Cash Withdrawal,Mobile App,Germany,0,linked to high-risk jurisdiction
+330,4fc9663f-20af-4f9e-8f7c-59ad0b483935,Kayla Pearson,LJSR22749545089203,2024-04-24,12450.85,USD,"Trevino, Henderson and Gonzalez",Wire Transfer,ATM,US,0,transaction inconsistent with customer profile
+331,3385db3b-e893-486d-a3fb-6609334b92a2,Gloria Contreras,WWOT59959465217073,2020-01-12,1707.64,EUR,"Walker, Hall and Hanson",Cash Withdrawal,Branch,US,0,transaction inconsistent with customer profile
+332,c4b27b21-bc0d-46ed-bb12-2ee53d305a07,Erin Singh,GMFA50150812473950,2020-04-02,29737.81,USD,Gonzalez and Sons,Cheque Deposit,Branch,US,0,rapid movement of funds without clear purpose
+333,b805ae3c-4312-4b58-a2a8-68e7380cc838,Ryan Sanchez,GAFI10261534735528,2025-04-20,22004.24,EUR,Johns-Jones,Wire Transfer,Branch,US,0,multiple small deposits suggesting structuring
+334,217bc29e-ec95-43e9-a1fa-246624f982ec,Cheryl Gray,LKTN30993842530428,2024-12-19,11784.66,EUR,Clark-Miller,Cheque Deposit,ATM,Germany,0,multiple small deposits suggesting structuring
+335,9d6932c9-a9db-47b9-8a7e-cb33787da6d7,Jordan Potter,UYQL78725587774969,2025-07-11,11921.51,GBP,Clark and Sons,Cheque Deposit,Online Banking,Nigeria,0,transaction inconsistent with customer profile
+336,6559b365-3c00-40f0-9cf8-987873bb84e5,Jeffery Bennett,FLIR12147853907895,2023-08-16,27880.23,EUR,Mcdonald-Ortiz,Wire Transfer,Mobile App,Germany,0,multiple small deposits suggesting structuring
+337,45e49a9e-5128-4026-bf5e-fb6bcdf40137,Christopher Hall,UCLC48881431115083,2022-11-02,47085.16,EUR,Leonard LLC,Cash Withdrawal,ATM,Hong Kong,0,linked to high-risk jurisdiction
+338,c4bb4ace-d0c8-4a67-bec6-2bbe4d7ec4b1,Denise Thornton,EYWX84044566907826,2021-12-08,15064.44,GBP,Cummings and Sons,Cheque Deposit,Mobile App,US,0,multiple small deposits suggesting structuring
+339,9645dec1-840d-414b-bbd5-48637974c90b,Nina Sharp,OKZC53663778052924,2020-01-31,42891.31,GBP,Cochran-Flowers,Cash Withdrawal,Branch,Germany,0,rapid movement of funds without clear purpose
+340,6cfbf173-6b4d-4d1a-b9b9-c13a56fe972b,Jennifer Osborne,RJKS09022599996636,2020-07-16,27908.61,GBP,"Hughes, Wells and Murphy",Cash Withdrawal,Online Banking,UAE,0,transaction inconsistent with customer profile
+341,e50dede5-a395-4867-b397-d1a1f6419405,Christopher Leonard,FBWT70231643348170,2023-02-19,46119.08,USD,"Smith, Murphy and Browning",Cash Deposit,Online Banking,UK,0,counterparty flagged in adverse media
+342,1c59b736-fd56-4b27-a833-79b8641f79aa,Jason Paul,MGEG46729949387430,2021-03-19,30185.81,GBP,Brown-Ross,Wire Transfer,Online Banking,Nigeria,0,multiple small deposits suggesting structuring
+343,54323b1c-869e-4836-bf30-ea12cebca264,Sherry Stevens,SBXC47546926329676,2025-08-09,15229.08,GBP,Hale Inc,Wire Transfer,Online Banking,Hong Kong,1,rapid movement of funds without clear purpose
+344,0b2d983a-f218-4128-b2da-61f764bfc76d,Seth Hill,URJV13768151185672,2022-02-24,45730.62,EUR,Hunter Group,Cheque Deposit,Online Banking,Nigeria,0,counterparty flagged in adverse media
+345,b1c9d0dc-a38c-435f-92bc-f09006d6fba7,Julia Cooper,MGMB04125777118372,2024-01-02,16148.59,USD,Skinner-Jackson,Cash Withdrawal,Mobile App,Germany,0,multiple small deposits suggesting structuring
+346,2d5f60d9-19bb-4bf0-9b63-9a38049ffb5f,Joseph Myers,CVYA42752308370816,2022-08-15,13151.93,EUR,Williams-Smith,Cash Withdrawal,Mobile App,UK,0,rapid movement of funds without clear purpose
+347,33a51ac6-c461-494d-a09c-fe40c5bca449,Jade Allen,CANA05313122068155,2024-10-12,38105.29,USD,"Lopez, Clark and Weaver",Wire Transfer,ATM,UAE,0,counterparty flagged in adverse media
+348,3b7f1998-1eed-4236-ad89-9035f05d45c7,Howard Thompson,MUKA63731495013649,2024-04-01,43217.83,EUR,Marquez PLC,Wire Transfer,Branch,UAE,0,counterparty flagged in adverse media
+349,18412e07-f583-4c69-807f-26542be4be9c,Vicki Horton,VYWE52571509976838,2024-12-30,28999.23,USD,"Mcneil, Hall and Jensen",Crypto Purchase,Online Banking,US,0,rapid movement of funds without clear purpose
+350,3c847821-4f10-4422-9fc2-2517e593562b,Nicole Harvey,BELP43263039752450,2024-06-06,28532.5,GBP,Wong-Roberts,Cash Withdrawal,ATM,UAE,0,rapid movement of funds without clear purpose
+351,bb9d92c0-d8d0-48db-baa0-66940610c42d,David Ryan,VHZV39685270171302,2021-09-26,48328.76,EUR,Davis PLC,Cash Withdrawal,Mobile App,US,0,multiple small deposits suggesting structuring
+352,ee8b46d3-cb94-4541-94ca-e4328c813e53,Jordan Simmons,OJFX33629344973471,2023-01-22,8546.36,EUR,Gray-Ruiz,Cheque Deposit,Mobile App,US,0,counterparty flagged in adverse media
+353,bc243f9f-9c01-4262-815a-da5d6c35e33c,Christopher Mckay,PAYM61498282467474,2023-03-11,49517.14,GBP,"Obrien, Jones and Taylor",Cheque Deposit,Branch,UK,0,transaction inconsistent with customer profile
+354,ea879f65-279c-458a-b21a-6d71782152e0,Adam Mason,XLPM66567491601692,2021-08-26,38240.51,USD,Krueger-Wise,Wire Transfer,Online Banking,UK,0,transaction inconsistent with customer profile
+355,8275b18a-593c-43f2-b8e5-1141c0676073,Madison Richardson,BUMN33705024972439,2024-12-01,11014.11,USD,"Skinner, Smith and Wise",Crypto Purchase,Branch,Germany,0,counterparty flagged in adverse media
+356,62649ce8-eab8-45be-b62c-09bfa4f73a30,Kevin Santana,QGNF64488694611952,2022-04-15,45646.3,EUR,"Clark, Goodman and Hale",Cash Withdrawal,Branch,UK,0,rapid movement of funds without clear purpose
+357,d0fee4f1-2b1c-4d3d-bcad-b3fd01a4c2d1,Brent Ayala MD,NUJX62252237281793,2021-07-30,691.36,EUR,Brown and Sons,Crypto Purchase,ATM,UK,0,rapid movement of funds without clear purpose
+358,4264e318-311f-4d4a-8258-9de2cf265489,Dr. Jessica Durham,DUFC41614150937710,2020-07-08,40327.77,GBP,Walton-Smith,Cash Deposit,Branch,Germany,1,linked to high-risk jurisdiction
+359,0ab74b5d-fcd4-4681-8a09-7b17951b2503,Joseph Smith,TQYI77596555535669,2020-06-26,31027.06,USD,Marks-Drake,Crypto Purchase,ATM,Nigeria,1,rapid movement of funds without clear purpose
+360,b2c454a4-dedb-4ef9-b4f8-a91300ca280f,Russell Buckley,ATDQ43579786305050,2022-10-08,23003.99,GBP,"Wallace, Lawson and Ross",Wire Transfer,ATM,Hong Kong,0,transaction inconsistent with customer profile
+361,592c6a0e-14d4-4d3a-8b40-fcdd9cd2da08,Timothy Galvan,VWDX64932898027148,2023-12-21,32721.41,EUR,Mosley Inc,Cash Deposit,Branch,Nigeria,0,counterparty flagged in adverse media
+362,3dabba61-8a69-4650-a9a2-e9cd7b6f65df,Christopher Raymond,WCDN02564347128715,2021-11-26,23852.65,EUR,"Miranda, Burke and Schneider",Cash Deposit,Online Banking,UK,0,rapid movement of funds without clear purpose
+363,be332380-b7aa-43b6-a900-b66f6083bf88,Jane May,RNZH34141115931952,2022-08-31,32280.87,USD,Ray-Smith,Cheque Deposit,Branch,Germany,0,linked to high-risk jurisdiction
+364,309a8327-891d-47fe-970e-287a0fd7b0f2,Veronica Flores,LZVZ28993160875243,2024-04-01,10649.71,EUR,"Bryant, Guzman and Thomas",Cheque Deposit,Mobile App,UAE,1,transaction inconsistent with customer profile
+365,d3e78237-cd21-44d3-9960-6af0aa546c79,Linda Parker,WDIW97374605233027,2023-05-02,34252.99,USD,Joyce-Hopkins,Cheque Deposit,Branch,US,0,multiple small deposits suggesting structuring
+366,05855672-fdb6-41a6-a8c0-e305d9387dfb,Gail Gregory,LYMM18443861259047,2025-07-26,881.34,GBP,Ray Group,Cheque Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+367,e5b015b4-4a84-425f-bb81-4ce1b22a2428,Daniel Goodman,XUAL91266201572018,2025-07-12,15033.92,EUR,Watkins-Booker,Wire Transfer,Mobile App,Hong Kong,0,multiple small deposits suggesting structuring
+368,3eb862c6-676c-469f-b8f9-1075a08145d2,David Burns,WTFU61764750111178,2021-11-29,19253.93,EUR,Matthews PLC,Wire Transfer,Branch,Germany,0,multiple small deposits suggesting structuring
+369,becfdded-b198-447f-8612-d4247ac067a6,Kevin Cruz,UWNJ92151826068887,2020-07-17,2779.45,USD,"Hood, Ryan and Fuentes",Wire Transfer,Branch,UAE,0,counterparty flagged in adverse media
+370,c0c3d59e-c0e5-4a1a-9fc4-5171a6d5dac6,Matthew Wilson,TWFA87510293218401,2021-01-22,47747.43,USD,"Evans, Burch and Jackson",Crypto Purchase,Branch,Hong Kong,0,rapid movement of funds without clear purpose
+371,00059b9d-a87d-41ff-b1fa-7e6afa236dbb,Angel Bautista,ZJVR72975859883103,2020-04-24,24581.11,USD,Thomas and Sons,Cheque Deposit,Mobile App,Nigeria,1,counterparty flagged in adverse media
+372,8d548038-9a26-4279-a25b-74adf519ab52,Ian Anderson,TNCR44626714628314,2025-05-21,33067.53,GBP,"Brewer, Klein and Elliott",Cheque Deposit,ATM,US,0,transaction inconsistent with customer profile
+373,9adda7c8-82ec-48aa-920c-d375a5d453c4,Roberto Stewart,ZNMA93141818615155,2022-04-28,13471.8,USD,Melton and Sons,Wire Transfer,Mobile App,UAE,0,transaction inconsistent with customer profile
+374,608d4b54-1913-4b90-8286-675d460db751,Courtney Lynn,ZDFQ49718594849102,2022-09-14,359.24,USD,White-Shaffer,Cash Withdrawal,ATM,UAE,1,transaction inconsistent with customer profile
+375,881c5211-c9eb-497b-b7ce-ddc4ad851456,Sonia Powell,SEIA82226940539672,2023-09-25,9450.85,USD,Lindsey-Shaw,Cheque Deposit,Mobile App,UK,1,multiple small deposits suggesting structuring
+376,8545b11f-6d82-4335-b3de-a9dc469c558b,Sierra Cervantes,JUCJ65111312901487,2020-02-03,27755.57,EUR,Rhodes-Randolph,Cheque Deposit,ATM,Nigeria,1,rapid movement of funds without clear purpose
+377,83d7cafc-7f70-4973-baca-bb7622ecf870,Megan Patel,DMAT30685389097283,2021-06-27,19451.2,GBP,Richardson and Sons,Cheque Deposit,Online Banking,Germany,0,rapid movement of funds without clear purpose
+378,0d08367e-f3d5-4737-9a71-504b8380d397,James Brooks,DKVH81447443096348,2020-04-20,8558.14,USD,Stafford-Charles,Crypto Purchase,ATM,Nigeria,1,linked to high-risk jurisdiction
+379,9d9363ea-0182-444d-9b12-0b1b0eb81b17,Edwin Rodriguez,LXFM50167318826170,2021-04-28,21790.35,USD,"Wright, Ruiz and Brooks",Crypto Purchase,Mobile App,UK,0,linked to high-risk jurisdiction
+380,2ea37b78-e466-4937-ada7-c95b5d4f9715,Debra Mayo,VOFE56053134026650,2021-05-13,36072.88,USD,"Gonzalez, Mendoza and Ortega",Cheque Deposit,Online Banking,Nigeria,1,multiple small deposits suggesting structuring
+381,7d338ca2-6bcc-472a-9e69-2c3f440b71a6,Rebecca Klein,KYYY68621102258030,2022-11-28,437.69,USD,Bray-Mclaughlin,Crypto Purchase,Mobile App,UAE,0,rapid movement of funds without clear purpose
+382,483fca72-4a1a-4c2e-baed-edf46f302743,Dr. David Hernandez,QFHI14363718923923,2021-01-09,40792.23,EUR,Morales LLC,Cheque Deposit,Online Banking,UAE,0,linked to high-risk jurisdiction
+383,256df639-edd9-436e-b132-8995fd8ac696,Luis Davis,BMNQ43356708604145,2022-05-21,24002.59,GBP,Dawson-Wright,Cash Withdrawal,ATM,UAE,0,rapid movement of funds without clear purpose
+384,0a77b5cc-2e87-4651-8c2c-a7fae525aeaf,Matthew Morris,JPIT16247554110825,2023-01-25,48391.38,GBP,"Patrick, Paul and Chapman",Crypto Purchase,Mobile App,UAE,0,rapid movement of funds without clear purpose
+385,a676ace1-3cfe-48e9-9f20-ac069ace8631,Kevin Miller,DEUX91093371189547,2021-09-19,18314.28,EUR,"Le, Williams and Lee",Wire Transfer,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+386,e43f05c8-40a5-42f7-b62b-9f628ced48ea,Sarah Meadows,LLOU16176880294240,2024-10-25,47654.93,USD,Bauer Ltd,Wire Transfer,Mobile App,UAE,0,transaction inconsistent with customer profile
+387,65c227c0-d085-449d-bd9f-82d730b05a0b,Joseph Palmer Jr.,OYQM86694320293908,2023-11-16,40966.38,USD,"Zimmerman, Warren and Turner",Cash Withdrawal,Online Banking,Hong Kong,0,multiple small deposits suggesting structuring
+388,44bd604f-b550-4e2b-8bde-7d883867f62d,Carolyn Williams,HJBU24240338105955,2020-09-15,32967.28,EUR,"Henson, Baker and Anderson",Cash Withdrawal,Mobile App,UK,0,counterparty flagged in adverse media
+389,531b49d8-4b7e-42df-9c8a-1631e5f95507,Miss Alexandra Kelly,XIFI08916498373543,2024-12-12,24013.81,USD,"Morton, Mullins and Moore",Cheque Deposit,Mobile App,Germany,1,multiple small deposits suggesting structuring
+390,6f144dc6-b9ed-433f-bad4-f3e03b523525,Steven Davis,FOFF39724042269312,2020-08-11,35111.55,EUR,Sanchez-Stout,Cheque Deposit,Branch,UK,0,multiple small deposits suggesting structuring
+391,b96c2da0-19a8-4c19-a70a-858cf86b2e95,Monica Morton,TDMM01002314290018,2022-11-17,8400.29,EUR,"Miller, Taylor and Malone",Cash Deposit,Mobile App,UAE,0,rapid movement of funds without clear purpose
+392,29c3d598-d0c2-4f21-b1bf-5c97e473b0b0,John Sanchez,RWIU81001841862030,2021-12-05,5386.63,GBP,Cruz-Gomez,Crypto Purchase,Online Banking,Germany,0,counterparty flagged in adverse media
+393,e1057ec8-ebf3-4f99-b9d3-8f2b496ec0c9,Melissa Espinoza,DPFD31451951510922,2023-08-24,29067.86,EUR,"Rogers, White and Coleman",Wire Transfer,Mobile App,UAE,0,counterparty flagged in adverse media
+394,4d334878-afe9-43dc-aad2-6db6e4a35a10,Donna Hutchinson,IPVL41022526771196,2022-05-15,34552.82,GBP,Davis and Sons,Crypto Purchase,Branch,Nigeria,1,rapid movement of funds without clear purpose
+395,5a449143-6290-4017-847d-336f2e8f2f7f,Jeff Steele,NTZU52366878878836,2020-09-16,46035.32,GBP,"Espinoza, Rose and Frank",Cash Deposit,Online Banking,UAE,0,rapid movement of funds without clear purpose
+396,b3fdec76-3826-45ad-bf8f-81eacfb0d68d,Isaiah Harris,ALRP21055247286333,2020-06-22,39235.07,EUR,"Taylor, Hayden and Padilla",Cash Withdrawal,ATM,Nigeria,1,rapid movement of funds without clear purpose
+397,b2351615-06be-4b4a-bbab-3b0e60a1451d,Jacqueline Miles,VSCP92025213109622,2023-12-30,16013.58,USD,"Taylor, Rose and Rush",Cash Deposit,Branch,UK,0,transaction inconsistent with customer profile
+398,565bb785-b8f9-45fc-a959-8983785e02ee,Matthew Smith,DEBU09282066784984,2021-12-07,33889.25,GBP,Huynh-Nelson,Wire Transfer,Online Banking,Germany,1,counterparty flagged in adverse media
+399,fa59607b-60a7-4a57-8581-17a1178926f3,Natalie Morales,BHMF89177566205634,2020-12-02,21375.83,USD,Miller PLC,Wire Transfer,Mobile App,Hong Kong,1,rapid movement of funds without clear purpose
+400,072e35dd-55e1-4880-98bb-62b7c75f41dc,Christopher Rodriguez,GTAY43830341990970,2020-05-29,19839.56,EUR,Davis-Parker,Cheque Deposit,Online Banking,Nigeria,0,rapid movement of funds without clear purpose
+401,484b824b-c06e-4029-9b4d-5bbffb04c6b1,Kathryn Edwards,MXLE15681820967904,2021-05-15,322.06,GBP,Fleming Inc,Wire Transfer,ATM,Hong Kong,0,transaction inconsistent with customer profile
+402,f3ebe658-17e1-48f6-a03e-7003e29cb897,Stacey Aguirre,UEYW28898572545960,2023-04-19,28909.66,EUR,Clark PLC,Wire Transfer,ATM,UAE,1,transaction inconsistent with customer profile
+403,2703c75d-f540-438e-9333-16799b5c4b58,Wendy Davis,AEYJ81717524214955,2020-10-04,13191.43,USD,White Group,Cheque Deposit,ATM,Germany,0,rapid movement of funds without clear purpose
+404,fa7de961-7927-4136-bc73-e35842089fc8,Shawn Santos,EDSP05466927589551,2023-07-07,29391.54,USD,"Cole, Rich and Esparza",Crypto Purchase,Mobile App,Germany,1,multiple small deposits suggesting structuring
+405,a4d47431-fa38-45a0-9ee0-8a700aecc94d,Richard Lyons,RAED46296136715778,2023-12-15,45942.26,EUR,Miller Ltd,Cash Deposit,Online Banking,UAE,1,multiple small deposits suggesting structuring
+406,ec285a93-f5a4-4270-aade-ae691bbcb748,Jeffrey Morales,CKKT73714708272359,2020-04-07,5935.75,USD,"Schroeder, Brown and Stokes",Wire Transfer,Mobile App,Nigeria,0,counterparty flagged in adverse media
+407,79315fc6-fa82-465d-ae1b-abe2ca208c07,Daniel Johnson,YVNI42121461476834,2021-07-25,19247.13,GBP,Davis Group,Cash Withdrawal,Online Banking,Germany,1,multiple small deposits suggesting structuring
+408,4c01f701-c0d0-4553-b69f-239b578e911f,Gregory Barnes,PRWZ26596089319925,2025-08-25,7100.8,USD,"Newton, Doyle and Stewart",Cash Withdrawal,Branch,UAE,0,rapid movement of funds without clear purpose
+409,ef0ec9cb-756a-4e2d-a581-18d126879443,Sean Wilson,VNIQ07279103368296,2021-11-02,6913.08,USD,Clark-Lee,Cheque Deposit,Mobile App,Nigeria,0,rapid movement of funds without clear purpose
+410,03add1a4-f481-49cb-93ab-8d5eadfc1dc4,Jack Turner,JQDW77665586851276,2023-03-05,35536.1,USD,Tran and Sons,Cash Withdrawal,Online Banking,UK,0,linked to high-risk jurisdiction
+411,48f79726-61ae-4255-af95-94898af2820e,Melissa Kim,JWTD11109617981789,2020-04-11,14675.29,USD,"Roberts, Fisher and Walker",Wire Transfer,ATM,US,0,counterparty flagged in adverse media
+412,1d4ff1c8-618e-42a7-8d34-dd8374629fb5,John Martinez,ZONU60538444463060,2020-02-18,37151.66,USD,Hernandez LLC,Cheque Deposit,Branch,Germany,1,counterparty flagged in adverse media
+413,d1edc618-84da-4679-9113-b5ffd73cad84,Emily Jackson,SNHR63960962626582,2023-09-20,41181.81,USD,Garcia and Sons,Cheque Deposit,Branch,Hong Kong,0,linked to high-risk jurisdiction
+414,93b1ee1d-a1a6-4f32-9e4d-acd68116fd6c,Sarah Burton,IRFK31106092098196,2020-03-19,49489.81,GBP,"Gross, Lucero and Walters",Wire Transfer,ATM,UK,0,multiple small deposits suggesting structuring
+415,3d5e69df-2fc2-447c-9bad-d755c7101f3d,Courtney Lee,HXYZ64041209117911,2021-03-16,43123.76,GBP,Green-White,Cash Withdrawal,Branch,US,0,counterparty flagged in adverse media
+416,5c8488db-d839-40c9-be86-d7f813cf44fe,Christine Garcia,ZANC71366572240299,2020-04-07,34487.77,EUR,Daugherty LLC,Cheque Deposit,Mobile App,US,0,linked to high-risk jurisdiction
+417,999921ec-9d2f-4e76-beb2-d1727be19731,Brooke Harmon,DGTA80882351305231,2021-01-28,40695.14,GBP,Hill-Gonzalez,Cheque Deposit,ATM,Germany,0,counterparty flagged in adverse media
+418,8d2eea22-b544-470c-993a-cb51178b55e7,Julie Lamb,NQMG42346199423767,2023-08-09,8502.03,EUR,"Burgess, Cabrera and Dean",Crypto Purchase,ATM,Germany,0,counterparty flagged in adverse media
+419,3320e68f-6de7-4482-a20f-4af49b77ba46,Jacqueline Chen,COFB84964985601256,2021-07-31,49275.87,EUR,Sanchez-Lewis,Cash Deposit,Online Banking,Nigeria,0,multiple small deposits suggesting structuring
+420,c78e4415-2521-41f9-9f39-0d2b5f25210e,Adam Barker,WKGO95381649383184,2025-03-03,43365.67,GBP,"Jones, Stafford and Fisher",Wire Transfer,Online Banking,US,0,linked to high-risk jurisdiction
+421,d03a9ed2-515a-4eea-af69-a1cfc19666e9,Craig Lang,PBIN11729596390409,2020-01-15,38097.53,EUR,Mitchell-Skinner,Cash Withdrawal,Mobile App,US,0,multiple small deposits suggesting structuring
+422,88914b26-e555-4570-8979-5e75671e9bb8,Amanda Newman,CPDZ64455618579064,2023-11-13,31427.86,USD,Allison-Coffey,Cash Withdrawal,Branch,Hong Kong,0,transaction inconsistent with customer profile
+423,f00d5a65-5fb8-4f18-97d3-ce211f14eb34,Alyssa Williams,AEDK63213580040104,2020-08-21,20202.25,EUR,Murphy-Salazar,Crypto Purchase,ATM,Nigeria,0,multiple small deposits suggesting structuring
+424,b2dbb2c5-4518-44c6-a12a-9cc6cfff0d34,Chad Murray,EKEY96718839774573,2020-10-12,29139.58,EUR,Miranda-Dawson,Cash Deposit,Mobile App,Hong Kong,0,multiple small deposits suggesting structuring
+425,df748fb5-d5e6-462f-8efa-daa15a5ed7eb,Matthew Foley,WCCP03037637153988,2022-08-31,42520.3,EUR,Erickson-Rios,Cash Withdrawal,Online Banking,Nigeria,0,rapid movement of funds without clear purpose
+426,ea041d0b-1b0c-4092-8127-a8f7d909e0c9,Thomas Cruz,OTQG63146249127113,2020-02-21,13499.99,USD,Lopez-Johnson,Crypto Purchase,Online Banking,Germany,0,multiple small deposits suggesting structuring
+427,5a19d7ab-73e0-467e-87e8-1b25a9715404,Timothy Miller,NGEM86850745106634,2021-08-11,44718.32,GBP,Thompson-Hill,Cash Deposit,Branch,Hong Kong,0,rapid movement of funds without clear purpose
+428,6efe2368-84c4-4de1-be5d-a21a9b81b898,Anthony Wright,DHDB09431814396661,2021-11-14,912.44,GBP,"Holloway, Holt and Simpson",Cash Withdrawal,Mobile App,UK,0,rapid movement of funds without clear purpose
+429,58fe7bd2-341d-45cd-8925-72852bc8906f,Michele Roberts,ADFQ97432512257207,2023-08-22,10195.68,EUR,Smith-Mccann,Wire Transfer,ATM,US,0,multiple small deposits suggesting structuring
+430,ade03e6c-2bb4-4408-93b4-c4f6e19a17f6,Alexandra Bell,PSAP37100943882211,2022-08-04,4757.67,USD,"Rogers, Henry and Bell",Crypto Purchase,Branch,UAE,0,linked to high-risk jurisdiction
+431,7c8ad37a-a9d5-4401-81e1-008c8bb3fbb2,Jimmy Carey,JWKQ97148026325703,2024-11-29,2684.19,EUR,"Dominguez, Jordan and Clark",Crypto Purchase,Online Banking,Nigeria,0,transaction inconsistent with customer profile
+432,f46eb787-ebaf-49c7-b19f-a2f716daa8f5,Brian Hill,UVRO82455696443098,2022-12-02,154.21,USD,"Martinez, Pope and Knight",Cash Deposit,Online Banking,Germany,0,rapid movement of funds without clear purpose
+433,49d52453-58d4-4949-8ad6-d3efcae2f489,Adam Ho,EOVE84982474140703,2022-05-29,563.42,EUR,"Martinez, Freeman and Smith",Crypto Purchase,Branch,Nigeria,0,rapid movement of funds without clear purpose
+434,002a0e3d-d588-4c8f-a906-5c795a2d6aee,Chad Koch,ZQVY82142369143075,2022-02-11,3634.33,USD,"Walsh, Henderson and Rasmussen",Cash Deposit,Branch,UK,0,multiple small deposits suggesting structuring
+435,eb91d7bc-42e1-4eb9-a49d-da44191f9e05,Eric Elliott,VKZS23426834414978,2021-07-23,6942.75,GBP,Patton-Bass,Wire Transfer,Branch,Germany,0,counterparty flagged in adverse media
+436,7120721e-86cd-4214-a37b-efd118963a6e,Kathy Jennings,LOLN76670806129439,2024-05-10,32536.01,USD,Martinez-Daniels,Crypto Purchase,Online Banking,Hong Kong,0,rapid movement of funds without clear purpose
+437,0db4897a-4b18-4a0d-a0b7-d81890c97f32,Jenna Powell,AOZY87010415914975,2020-07-08,30842.19,USD,Yang Ltd,Wire Transfer,Branch,UK,1,transaction inconsistent with customer profile
+438,0d92bc7e-b78a-4037-bd46-ebd582c52802,Kelli Hart,PEHV24407931102918,2020-10-27,29519.74,USD,Harris Group,Crypto Purchase,Mobile App,UAE,0,linked to high-risk jurisdiction
+439,719deadd-817c-4779-952d-8f91064fe164,Timothy Evans,PFHR49791620223288,2021-09-14,13920.69,GBP,Castillo-Roberts,Wire Transfer,ATM,Hong Kong,1,multiple small deposits suggesting structuring
+440,7e32e5d0-96b9-4974-b587-03c5199ae3da,Donald Cruz,ZDON62047196094097,2020-05-12,10351.74,EUR,Estes-Mcdonald,Cheque Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+441,0255b13b-46e3-4efc-b556-6ff1b91ace28,Mrs. Savannah Gordon,LWQM81225957244617,2023-03-15,39211.7,GBP,Obrien-White,Cash Withdrawal,Mobile App,UK,0,counterparty flagged in adverse media
+442,c6807bb4-81c9-44a0-ad6a-e39fb5604484,Deanna Wolfe,SSLS96100231177533,2020-11-23,3643.5,GBP,Chandler Group,Crypto Purchase,ATM,US,0,counterparty flagged in adverse media
+443,ec20d201-6b88-4cd0-b92b-7b46c17d049c,Logan Wilson,XCOY59025176298334,2024-03-05,21101.09,EUR,Shelton-Perez,Wire Transfer,Mobile App,UK,1,transaction inconsistent with customer profile
+444,d057ab85-6f1e-40de-a97e-b3f4bdfdcc7b,Rachel Miller,AUVD30205698152873,2021-10-06,788.29,GBP,"Carey, Mason and Kelly",Cash Deposit,Branch,Nigeria,0,counterparty flagged in adverse media
+445,234bae09-da79-4686-8f06-c963e65664ac,Jessica Garrett,CSCE84117309850344,2023-04-28,38378.79,USD,"Howard, Brennan and Moore",Cash Withdrawal,Branch,Hong Kong,0,counterparty flagged in adverse media
+446,934a85d9-88cf-4fa2-9324-97ee49bee3dd,Joseph Carr,JMTB81974005643502,2021-09-26,7718.75,GBP,"Montoya, Rivera and Todd",Crypto Purchase,Branch,Germany,0,linked to high-risk jurisdiction
+447,3c5168b0-0ff4-42d6-a0d6-5081e98dc5f7,Robert Elliott DDS,YZBL16991872401078,2021-11-30,26865.87,USD,"Bell, Woods and Harrington",Cheque Deposit,Branch,UAE,0,linked to high-risk jurisdiction
+448,057d4e28-3a4e-4920-b8b1-f902e05f039c,Allison Casey,GRTM08706626682171,2025-03-27,2989.51,GBP,Bell-Cooper,Cash Withdrawal,Branch,Nigeria,0,transaction inconsistent with customer profile
+449,3b668afa-3cf8-4913-8ed4-0264eb068b1e,Adam Gutierrez,YZZR90030102724055,2025-02-14,15533.57,EUR,"Zamora, Bolton and Anderson",Wire Transfer,Branch,UK,0,transaction inconsistent with customer profile
+450,1f540e96-a857-4900-ba8c-2c3665d77163,Angela Mays,GPWX53745843845881,2020-06-16,8275.25,USD,Mccullough-Thornton,Cheque Deposit,ATM,US,0,multiple small deposits suggesting structuring
+451,14150ad9-479f-4a14-bc78-1b989f32fd3e,Chad Daugherty,HJXR31520377107044,2025-01-01,36673.5,GBP,Evans-Hanna,Cash Deposit,ATM,Nigeria,0,transaction inconsistent with customer profile
+452,9c186d49-dac5-409e-8772-9adf0f49d01a,Albert Reyes,OBHG62680408509549,2021-11-03,13221.19,EUR,Peterson PLC,Cash Deposit,Mobile App,Nigeria,0,transaction inconsistent with customer profile
+453,c8594dfb-6d73-4d1d-9da1-497a6f1f9af1,Nancy Brown,DRMX48769984267320,2022-05-22,25030.54,EUR,"Tapia, Miller and Wright",Wire Transfer,ATM,US,0,transaction inconsistent with customer profile
+454,923278bf-5668-4530-8bbb-2e9a8af53d42,Luis Ward,VIZU90149542770707,2020-04-24,44723.99,EUR,Castillo-Richard,Cash Deposit,Online Banking,Hong Kong,0,transaction inconsistent with customer profile
+455,945eb87f-0eff-4a6b-a89a-b92d37c486a1,Destiny Bishop,KCOF44472322903102,2024-04-23,42948.58,GBP,Riley-Williams,Wire Transfer,Branch,Nigeria,0,linked to high-risk jurisdiction
+456,f3a2dc1d-0f91-4e97-ba5b-171cb7a4c108,Deanna Scott,VLRW09351187181335,2024-11-07,9030.15,GBP,Calderon-Becker,Cheque Deposit,Mobile App,US,0,rapid movement of funds without clear purpose
+457,e037e953-6d2d-4cb9-a452-b5591246d2a5,Alexander Lawson,LKNU57490250429019,2021-10-19,45801.15,USD,Dixon-Norman,Crypto Purchase,Branch,Germany,0,counterparty flagged in adverse media
+458,b67cb2ac-94dc-4c97-8891-4d9982183bb9,Daniel Rivas,BVXE61139898681809,2024-01-07,33698.95,GBP,"Warren, Alexander and Adams",Wire Transfer,Online Banking,Germany,0,rapid movement of funds without clear purpose
+459,e93bda3b-4b06-43e2-9343-2c76d604ae9f,David Saunders,LHOK13765158815793,2023-10-26,3539.43,USD,Hall-Carey,Crypto Purchase,ATM,UAE,1,rapid movement of funds without clear purpose
+460,89a1321d-ecfb-4936-a012-6ebbfc9b519a,Terry Craig,VETI45511668297327,2020-02-18,497.66,GBP,Martinez LLC,Crypto Purchase,ATM,Hong Kong,0,rapid movement of funds without clear purpose
+461,ee1caec8-b61d-4f43-8df8-dff9c3f86f2d,Brian Booth,NAWF12886652683415,2022-11-11,18476.85,USD,"Franklin, Rodriguez and Bowen",Wire Transfer,Online Banking,US,1,rapid movement of funds without clear purpose
+462,5ade80d4-ebb4-4c9e-bd1e-9dd812e1725b,Susan Mccoy,XNJY72298120995765,2023-09-24,1293.12,EUR,Romero PLC,Crypto Purchase,Branch,UAE,1,rapid movement of funds without clear purpose
+463,18ce58d1-c5e3-4e15-b1dc-527047802d60,Johnny Williams,QQSQ64565220368499,2022-09-03,42465.4,EUR,Reed and Sons,Crypto Purchase,Branch,US,0,linked to high-risk jurisdiction
+464,7c9428af-461a-4f63-89b0-16e51e595d1f,Stephen Roberts,ITYD34213882090883,2020-01-21,21048.81,GBP,Wall-Johnson,Wire Transfer,ATM,UK,1,linked to high-risk jurisdiction
+465,f2a83faa-f11a-41f5-8826-80f934010b60,Monique Meyer,OJDW17674124151315,2021-05-01,44874.64,EUR,"Rogers, Chavez and Moss",Cash Withdrawal,ATM,Nigeria,0,transaction inconsistent with customer profile
+466,b4f17ca9-12f7-46d1-86ec-757fac0d8818,Stephanie Johnson,DWZQ53800329633472,2024-02-14,29080.45,EUR,Gross LLC,Wire Transfer,Mobile App,UK,0,transaction inconsistent with customer profile
+467,e0389eb7-a280-4710-b2d5-ad8721bd1db7,Jose Cummings,GANC78932064969357,2024-07-06,21805.65,GBP,"Best, Humphrey and Pittman",Wire Transfer,ATM,UAE,0,rapid movement of funds without clear purpose
+468,7c2ce385-ab00-464e-8ac8-1bdae0028f9a,Mark Harper MD,JDHD46753612751562,2024-02-11,35066.21,EUR,Burke-Mcdaniel,Crypto Purchase,ATM,Nigeria,0,transaction inconsistent with customer profile
+469,81eab1da-4496-4883-8a7a-677b076a16e7,Samuel Ortiz,RYKI56676640473504,2023-10-22,47183.38,GBP,Walker-Hutchinson,Cheque Deposit,Branch,US,1,rapid movement of funds without clear purpose
+470,a012c6c2-c790-484c-b4c9-93ae8938279c,Walter Bishop,ETRA06155810835832,2024-07-22,23356.15,USD,Heath-Perez,Cash Deposit,ATM,US,0,rapid movement of funds without clear purpose
+471,5fb698a5-e920-4b3a-a951-c8a7cd210a34,Daniel Quinn,ABAY81867024403304,2021-01-19,13323.9,GBP,Rios-Anderson,Cash Deposit,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+472,dcaaf6a5-451e-41db-a06a-46b2bd93183f,Benjamin Bowen,YXNA08921963945680,2022-07-27,2112.46,USD,Stevens-Garcia,Wire Transfer,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+473,78adb182-9381-4bb3-a7f2-f07ef821947c,Jeffrey Walker,NRIP48836076581739,2020-03-18,19872.6,GBP,Wise-West,Crypto Purchase,ATM,US,1,rapid movement of funds without clear purpose
+474,a48fc1f1-1be4-4ba9-902a-d0197a0ffa86,Charles Soto,CDRF37931269789307,2022-02-22,42744.61,EUR,Collins-Morgan,Cheque Deposit,Online Banking,UK,0,linked to high-risk jurisdiction
+475,b062259e-524a-4652-8958-b354268e81b4,Jennifer Smith,WGYR78753577881161,2023-03-13,6160.52,GBP,Sherman and Sons,Wire Transfer,Online Banking,US,0,multiple small deposits suggesting structuring
+476,2a8be289-1f19-497e-bf86-ad63851ab93f,Sergio Wilson,NPFU87286604164485,2025-03-26,34345.63,EUR,Elliott-Martin,Cash Deposit,ATM,UK,1,transaction inconsistent with customer profile
+477,34579c7f-af5d-499c-85f3-cb124a4a5612,Tiffany Watson,TIPO35228705622710,2022-08-26,9967.74,EUR,"Lopez, Benson and Medina",Cash Withdrawal,Online Banking,UK,0,multiple small deposits suggesting structuring
+478,9ffe3709-0fa4-4293-983f-36db54beb7e0,Christopher Bell,RHLU03446945964883,2020-08-28,6214.13,USD,"Hernandez, Cross and Ramirez",Cash Deposit,Online Banking,Germany,0,rapid movement of funds without clear purpose
+479,206faddb-1a31-487e-904c-01a1434fe133,Laurie Miranda,KSYS94973203319222,2024-01-17,24856.71,USD,Morris Inc,Cash Withdrawal,Online Banking,UAE,0,linked to high-risk jurisdiction
+480,708f75a1-cea6-49bc-82ff-1dad2310c9fb,John Turner,YDHR66675485819324,2021-03-19,13821.59,USD,Castro-Henry,Wire Transfer,Branch,Germany,0,linked to high-risk jurisdiction
+481,1ec80917-af74-4001-8023-539bc9f99d37,Jessica Bailey,ALOY56398365203758,2021-08-28,32399.19,USD,Willis LLC,Cash Withdrawal,Mobile App,UK,1,rapid movement of funds without clear purpose
+482,ea725584-5e6e-487a-a939-f79018177e4a,Thomas Lawson,BUIU76044090797727,2025-07-04,6948.08,GBP,"Aguirre, Johnson and Johnson",Cheque Deposit,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+483,b4a4cb80-2737-4316-b69b-8391e4ee8f51,Shelby Anderson,NDBO05184390552958,2020-02-14,39762.83,USD,"Powell, Monroe and Caldwell",Crypto Purchase,Mobile App,Germany,0,multiple small deposits suggesting structuring
+484,c2e41a50-d336-40db-b164-82fe10a0e260,Monica Miller,OBIT38620448515791,2024-10-25,45642.58,EUR,Davis-Hardin,Crypto Purchase,Mobile App,UAE,1,multiple small deposits suggesting structuring
+485,2f875748-161f-47a1-bac3-d0572eb86221,Mark Smith,FZAG57134324064242,2024-10-21,29896.11,GBP,Gutierrez-Conley,Crypto Purchase,Branch,Nigeria,0,counterparty flagged in adverse media
+486,2d5737a0-3300-42f1-a231-8ce645d62ecd,Deanna Gonzales,CPLS55872096289365,2025-06-30,49980.33,GBP,"Hogan, Clark and Lyons",Cash Deposit,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+487,be3de265-d471-4d86-8d36-645980f6c26c,Ann Ayala,IGOI01827279559690,2022-09-28,40832.63,EUR,"Garcia, Howard and Santana",Cash Deposit,Online Banking,Germany,0,rapid movement of funds without clear purpose
+488,55afb783-79ba-49db-abe1-610b28a3df6e,Steven Lopez,LJFO82079799667345,2025-02-10,17804.75,GBP,Olson-Morales,Wire Transfer,Online Banking,Germany,0,multiple small deposits suggesting structuring
+489,e09f6e24-edd2-4200-b884-195d0a45e44d,Timothy Mcintosh,DNNY49690282498392,2021-02-07,45707.6,GBP,"Cook, Choi and Waller",Crypto Purchase,Online Banking,Germany,0,rapid movement of funds without clear purpose
+490,2436c8de-c40c-4bde-8af9-19244f2c8cfd,Judy Martin,AVEG24412336132850,2024-01-23,27152.02,GBP,Cooper Group,Cash Withdrawal,Branch,UK,1,counterparty flagged in adverse media
+491,b2e33ad9-64e0-4880-afd1-3c738cc19913,John Bennett,OWHY16252654696815,2024-02-26,11018.57,EUR,"Yang, Willis and Walker",Cash Withdrawal,Branch,UAE,0,linked to high-risk jurisdiction
+492,3c33499f-c491-4b7f-ad9b-e5429bc81ea5,Gerald Morrow,TTYM13273034615626,2021-04-13,40341.63,USD,Collins-Leonard,Wire Transfer,ATM,UK,1,counterparty flagged in adverse media
+493,f5611747-42d2-4c74-88ea-66717b0c036b,Cassie Sanders,QDOZ15160252986707,2025-07-24,35264.35,GBP,"Morales, Wise and Turner",Cash Deposit,ATM,UK,0,rapid movement of funds without clear purpose
+494,1daf7374-a255-40ef-bdf7-f8f04236d2f9,Rebekah Cole,LYPW58512686120594,2021-09-05,29342.23,USD,"Hess, Luna and Gibson",Crypto Purchase,ATM,US,0,rapid movement of funds without clear purpose
+495,0a333eef-481e-47f3-b6fa-b8280c6d5a71,John Richardson,TVLI65408424560754,2025-05-29,39612.94,USD,Larson LLC,Crypto Purchase,Online Banking,Hong Kong,0,counterparty flagged in adverse media
+496,bd1a2704-8801-46fc-895f-6d43bb5e14d6,Christopher Nichols,EXEU76457938970155,2020-04-28,39370.89,GBP,Lynch Ltd,Cheque Deposit,Online Banking,Nigeria,0,multiple small deposits suggesting structuring
+497,19e32dbe-e1cd-4b70-8ffe-7547a347cf55,William Miller,UXJN60241613944988,2022-01-27,6454.68,EUR,"Lindsey, Brooks and Kennedy",Cash Deposit,Mobile App,Germany,1,counterparty flagged in adverse media
+498,46586cb2-6fdb-4b51-af7b-80f1c2be7bac,Paula Hill,VBTM24406306244795,2020-10-28,15979.02,EUR,Walker Ltd,Wire Transfer,Branch,Nigeria,1,transaction inconsistent with customer profile
+499,9c83cfae-1050-4d65-b897-3d1553199080,Michael Wilcox,SNUT58678055557277,2021-10-16,11976.0,USD,"Wolfe, Chambers and Scott",Wire Transfer,Branch,Hong Kong,0,multiple small deposits suggesting structuring
+500,92419671-da2f-499b-a923-895d08429e20,Lynn Hoffman,LCGX85445770299295,2024-10-21,22386.83,USD,Perry-Hubbard,Wire Transfer,Online Banking,Hong Kong,1,multiple small deposits suggesting structuring
