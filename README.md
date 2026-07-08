@@ -1,8 +1,8 @@
-\# suspicious activity report (sar) drafting prototype
+# suspicious activity report (sar) drafting prototype
 
 
 
-\## problem
+## problem
 
 writing suspicious activity reports (sars) is manual and repetitive.  
 
